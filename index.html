@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Class II EVS Interactive Practice Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="top-banner">
+      <div class="banner-left">
+        <span class="mascot" aria-hidden="true">🦉</span>
+        <div>
+          <h1>Class II EVS Practice Studio</h1>
+          <p class="subtitle">Interactive Practice Worksheets &bull; Chapters 11 to 16</p>
+        </div>
+      </div>
+      <div class="banner-right">
+        <div class="star-counter" title="Total Stars Earned">
+          <span>⭐</span>
+          <strong id="totalStars">0</strong>
+          <small>Stars</small>
+        </div>
+        <button id="parentToggleBtn" class="parent-btn" title="Show or Hide Answer Key for Parent/Teacher">
+          🔑 Parent Key: <span id="parentModeLabel">OFF</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Student Details & Worksheet Selector -->
+    <section class="control-deck">
+      <div class="student-strip">
+        <div class="input-chip">
+          <label for="studentName">👧 Student Name:</label>
+          <input type="text" id="studentName" placeholder="Enter your name" />
+        </div>
+        <div class="input-chip">
+          <label for="rollNo">🏷️ Roll No:</label>
+          <input type="text" id="rollNo" placeholder="e.g. 12" />
+        </div>
+        <div class="input-chip">
+          <label for="practiceDate">📅 Date:</label>
+          <input type="date" id="practiceDate" />
+        </div>
+      </div>
+
+      <nav class="worksheet-tabs" aria-label="Choose Practice Worksheet">
+        <button class="ws-tab active" data-ws="0">
+          <span class="tab-badge">Worksheet 1</span>
+          <strong>Food • Houses • Clothes</strong>
+          <small>Chapters 11, 12 &amp; 13 &bull; 20 Marks</small>
+        </button>
+        <button class="ws-tab" data-ws="1">
+          <span class="tab-badge">Worksheet 2</span>
+          <strong>Air • Water • Transport</strong>
+          <small>Chapters 14, 15 &amp; 16 &bull; 20 Marks</small>
+        </button>
+        <button class="ws-tab" data-ws="2">
+          <span class="tab-badge">Worksheet 3</span>
+          <strong>Mixed Revision Challenge</strong>
+          <small>Chapters 11–16 &bull; 20 Marks</small>
+        </button>
+      </nav>
+    </section>
+
+    <!-- Active Worksheet Area -->
+    <main id="worksheetContainer" class="worksheet-sheet"></main>
+
+    <!-- Action Footer -->
+    <footer class="sheet-actions">
+      <button id="checkAnswersBtn" class="btn-primary">🌟 Check My Answers!</button>
+      <button id="resetSheetBtn" class="btn-secondary">🔄 Clear &amp; Try Again</button>
+      <button id="printSheetBtn" class="btn-outline">🖨️ Print Worksheet</button>
+    </footer>
+
+    <!-- Results Banner -->
+    <section id="resultBanner" class="result-banner hidden" aria-live="polite"></section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
