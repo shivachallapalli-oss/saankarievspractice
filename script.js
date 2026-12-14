@@ -1,603 +1,591 @@
-// Class II EVS Interactive Practice Studio
-// Complete digitisation of Practice Worksheets 1, 2 & 3 with instant feedback & Parent Answer Key
+// Computer Science Interactive Practice Studio
+// Digitises both enclosed Class II Computer Science Worksheets (Lessons 5 & 6: MS Word 2021 & Draw with Paint)
 
 const WORKSHEETS = [
   {
     id: 1,
-    title: "PRACTICE WORKSHEET – 1",
-    chapters: "Chapters 11, 12 & 13: Food • Types of Houses • Types of Clothes",
-    subject: "Environmental Studies",
-    className: "Class II",
+    title: "Computer Science Worksheet – 1",
+    subtitle: "Lesson 5: MS Word 2021 and Lesson 6: Draw with Paint",
+    subject: "Computer Science",
     maxMarks: 20,
-    instructions: "Read each question carefully. Click the right buttons or type your answers neatly!",
-    sectionA: {
-      fillBlanks: [
-        {
-          num: 1,
-          prompt: "Fruits and vegetables are __________ foods.",
-          options: ["protective", "energy-giving"],
-          answer: "protective",
-          explanation: "Fruits and vegetables protect us from falling sick!"
-        },
-        {
-          num: 2,
-          prompt: "A house made of bricks, cement and steel is called a __________ house.",
-          options: ["pucca", "kutcha"],
-          answer: "pucca",
-          explanation: "Pucca houses are strong houses made of bricks, cement, and steel."
-        },
-        {
-          num: 3,
-          prompt: "We wear __________ clothes in winter to stay warm.",
-          options: ["woollen", "cotton"],
-          answer: "woollen",
-          explanation: "Woollen clothes trap body heat and keep us warm in winter."
-        },
-        {
-          num: 4,
-          prompt: "Houses built on poles in rainy places are called __________ houses.",
-          options: ["stilt", "igloo"],
-          answer: "stilt",
-          explanation: "Stilt houses stand on wooden or bamboo poles above rainwater."
-        }
-      ],
-      mcq: [
-        {
-          num: 5,
-          prompt: "Which of the following is a body-building food?",
-          options: ["a) Dal", "b) Sugar", "c) Bread"],
-          answer: "a) Dal",
-          explanation: "Dal (pulses) helps our muscles and bones grow strong."
-        },
-        {
-          num: 6,
-          prompt: "Which house is made of snow blocks?",
-          options: ["a) Tent", "b) Igloo", "c) Houseboat"],
-          answer: "b) Igloo",
-          explanation: "An igloo is a dome-shaped house built with blocks of snow."
-        },
-        {
-          num: 7,
-          prompt: "Wool comes from the fleece of a __________.",
-          options: ["a) cow", "b) sheep", "c) cotton plant"],
-          answer: "b) sheep",
-          explanation: "We get wool from the thick hair (fleece) of sheep."
-        }
-      ],
-      trueFalse: [
-        {
-          num: 8,
-          prompt: "We should eat our meals at fixed times.",
-          answer: "True",
-          explanation: "Eating meals on time keeps our digestion healthy."
-        },
-        {
-          num: 9,
-          prompt: "Houseboats are seen in Kerala and Kashmir.",
-          answer: "True",
-          explanation: "Tourists and locals enjoy floating houseboats in Kerala and Kashmir."
-        },
-        {
-          num: 10,
-          prompt: "Raincoats are made of cotton.",
-          answer: "False",
-          explanation: "False — raincoats are made of waterproof material like plastic or rubber."
-        }
-      ]
-    },
-    sectionB: [
+    sections: [
       {
-        num: 11,
-        prompt: "What are the three main food groups?",
-        marks: 2,
-        keywords: ["energy", "body", "protective"],
-        modelAnswer: "Energy-giving foods, body-building foods, and protective foods. (2M for all three; 1M for two)"
+        code: "Section A",
+        title: "Hard Words",
+        marks: 4,
+        instruction: "Write one neat line about each computer word.",
+        type: "open",
+        items: [
+          {
+            id: "w1_a1",
+            num: 1,
+            prompt: "Document",
+            marks: 1,
+            keywords: ["file", "work", "type", "text", "page", "word"],
+            modelAnswer: "A document is a file created in MS Word where we type text, letters, or stories."
+          },
+          {
+            id: "w1_a2",
+            num: 2,
+            prompt: "Toolbar",
+            marks: 1,
+            keywords: ["icon", "button", "command", "quick", "save", "undo"],
+            modelAnswer: "A toolbar is a bar with small icons/buttons for quick commands like Save, Undo, and Redo."
+          },
+          {
+            id: "w1_a3",
+            num: 3,
+            prompt: "Ribbon",
+            marks: 1,
+            keywords: ["top", "tab", "group", "command", "tool"],
+            modelAnswer: "The Ribbon is the wide band at the top of the window that holds tabs and command groups."
+          },
+          {
+            id: "w1_a4",
+            num: 4,
+            prompt: "Shortcut",
+            marks: 1,
+            keywords: ["key", "keyboard", "fast", "quick", "ctrl"],
+            modelAnswer: "A shortcut is a combination of keyboard keys (such as Ctrl + S) used to perform a task quickly."
+          }
+        ]
       },
       {
-        num: 12,
-        prompt: "Why do we need a house?",
-        marks: 2,
-        keywords: ["rain", "heat", "cold", "protect", "animal", "insect"],
-        modelAnswer: "To protect us from rain, heat, cold, insects, and wild animals. (Any 3 points for 2M)"
+        code: "Section B",
+        title: "Fill in the Blanks",
+        marks: 5,
+        instruction: "Type the missing word in each blank (use the Helpful Word Bank if needed!).",
+        wordBank: ["software", "cursor", "Ctrl + S", "MS Paint", "Shift"],
+        type: "fill",
+        items: [
+          {
+            id: "w1_b1",
+            num: 1,
+            prompt: "MS Word is the most widely used word-processing ______________________.",
+            accepted: ["software", "program", "application"],
+            displayAnswer: "software",
+            explanation: "MS Word is a word-processing software."
+          },
+          {
+            id: "w1_b2",
+            num: 2,
+            prompt: "The blinking vertical line in the document area is called the ______________________.",
+            accepted: ["cursor", "insertion point"],
+            displayAnswer: "cursor",
+            explanation: "The blinking vertical line shows where your typed text will appear—it is called the cursor."
+          },
+          {
+            id: "w1_b3",
+            num: 3,
+            prompt: "The keyboard shortcut to save a document is ______________________.",
+            accepted: ["ctrl + s", "ctrl+s", "ctrls", "control + s", "control+s"],
+            displayAnswer: "Ctrl + S",
+            explanation: "Pressing Ctrl + S saves your document right away."
+          },
+          {
+            id: "w1_b4",
+            num: 4,
+            prompt: "______________________ is a program used to draw and colour pictures.",
+            accepted: ["ms paint", "paint", "microsoft paint"],
+            displayAnswer: "MS Paint (Paint)",
+            explanation: "MS Paint is a drawing and colouring program in Windows."
+          },
+          {
+            id: "w1_b5",
+            num: 5,
+            prompt: "Hold the ______________________ key with the oval tool to draw a perfect circle.",
+            accepted: ["shift", "shift key"],
+            displayAnswer: "Shift",
+            explanation: "Holding the Shift key while dragging the Oval tool draws a perfect circle."
+          }
+        ]
       },
       {
-        num: 13,
-        prompt: "Name any two natural fibres.",
-        marks: 2,
-        keywords: ["cotton", "wool", "silk", "jute"],
-        modelAnswer: "Cotton and wool (also accept silk or jute). (1M each)"
+        code: "Section C",
+        title: "Multiple Choice Questions",
+        marks: 4,
+        instruction: "Click the correct answer.",
+        type: "mcq",
+        items: [
+          {
+            id: "w1_c1",
+            num: 1,
+            prompt: "Which software is used for typing letters, poems and stories?",
+            options: ["a) MS Paint", "b) MS Word", "c) Calculator"],
+            answer: "b) MS Word",
+            explanation: "MS Word is designed for typing and formatting text documents like letters, poems, and stories."
+          },
+          {
+            id: "w1_c2",
+            num: 2,
+            prompt: "Which bar is located at the very bottom of the window?",
+            options: ["a) Title bar", "b) Status bar", "c) Ribbon"],
+            answer: "b) Status bar",
+            explanation: "The Status bar sits at the bottom of the window and shows page count, word count, and zoom."
+          },
+          {
+            id: "w1_c3",
+            num: 3,
+            prompt: "Who made the first Windows Paint?",
+            options: ["a) Bill Gates", "b) Dan McCabe"],
+            answer: "b) Dan McCabe",
+            explanation: "Dan McCabe created the first version of Windows Paint (Paintbrush)."
+          },
+          {
+            id: "w1_c4",
+            num: 4,
+            prompt: "Which tool copies a colour from a picture?",
+            options: ["a) Brushes", "b) Colour picker"],
+            answer: "b) Colour picker",
+            explanation: "The Colour picker (eyedropper) copies any colour from your drawing."
+          }
+        ]
+      },
+      {
+        code: "Section D",
+        title: "Question and Answer",
+        marks: 7,
+        instruction: "Write clear answers in complete sentences.",
+        type: "open",
+        items: [
+          {
+            id: "w1_d1",
+            num: 1,
+            prompt: "What is a word processor?",
+            marks: 2,
+            keywords: ["software", "program", "type", "edit", "text", "document"],
+            modelAnswer: "A word processor is a computer software used to type, edit, format, and save text documents like letters and stories. (2M)"
+          },
+          {
+            id: "w1_d2",
+            num: 2,
+            prompt: "How do you save your work in MS Word? Write the steps.",
+            marks: 3,
+            steps: 3,
+            keywords: ["file", "save", "name", "type", "click"],
+            modelAnswer: "i) Click on the File tab (or Save icon).  ii) Choose a location and type a file name.  iii) Click on the Save button. (3M)"
+          },
+          {
+            id: "w1_d3",
+            num: 3,
+            prompt: "What is Paint?",
+            marks: 1,
+            keywords: ["program", "software", "draw", "colour", "color", "picture"],
+            modelAnswer: "Paint (MS Paint) is a simple graphics program used to draw, colour, and edit pictures on a computer. (1M)"
+          },
+          {
+            id: "w1_d4",
+            num: 4,
+            prompt: "What is the use of the Crop tool?",
+            marks: 1,
+            keywords: ["cut", "keep", "selected", "remove", "unwanted", "part"],
+            modelAnswer: "The Crop tool keeps only the selected part of a picture and removes the unwanted outer area. (1M)"
+          }
+        ]
       }
-    ],
-    sectionC: {
-      type: "match",
-      heading: "V. Match the following (choose the matching description):",
-      choices: [
-        { value: "a", label: "a) Worn in winter" },
-        { value: "b", label: "b) A house on wheels" },
-        { value: "c", label: "c) Energy-giving foods" },
-        { value: "d", label: "d) Protective foods" }
-      ],
-      items: [
-        { num: 14, left: "Rice and bread", answer: "c", explanation: "Rice and bread give us energy to work and play." },
-        { num: 15, left: "Fruits and vegetables", answer: "d", explanation: "Fruits and vegetables are protective foods." },
-        { num: 16, left: "Woollen clothes", answer: "a", explanation: "Woollen clothes are worn in winter." },
-        { num: 17, left: "Caravan", answer: "b", explanation: "A caravan is a house on wheels." }
-      ]
-    }
+    ]
   },
   {
     id: 2,
-    title: "PRACTICE WORKSHEET – 2",
-    chapters: "Chapters 14, 15 & 16: Air • Water • Means of Transport",
-    subject: "Environmental Studies",
-    className: "Class II",
+    title: "Computer Science Worksheet – 2",
+    subtitle: "Lesson 5: MS Word 2021 and Lesson 6: Draw with Paint",
+    subject: "Computer Science",
     maxMarks: 20,
-    instructions: "Read each question carefully. Click the right buttons or type your answers neatly!",
-    sectionA: {
-      fillBlanks: [
-        {
-          num: 1,
-          prompt: "We take in __________ to breathe.",
-          options: ["oxygen", "smoke"],
-          answer: "oxygen",
-          explanation: "Living beings need clean oxygen in the air to breathe."
-        },
-        {
-          num: 2,
-          prompt: "We dig __________ to get groundwater.",
-          options: ["wells", "roads"],
-          answer: "wells",
-          explanation: "Wells and tube-wells help us reach water stored underground."
-        },
-        {
-          num: 3,
-          prompt: "Vehicles that run on land are called __________ transport.",
-          options: ["land", "water"],
-          answer: "land",
-          explanation: "Cars, buses, and trains move on land."
-        },
-        {
-          num: 4,
-          prompt: "Trains that carry only goods are called __________ trains.",
-          options: ["freight", "passenger"],
-          answer: "freight",
-          explanation: "Freight (or goods) trains carry cargo from place to place."
-        }
-      ],
-      mcq: [
-        {
-          num: 5,
-          prompt: "Which of these is a source of water?",
-          options: ["a) River", "b) Stone", "c) Chalk"],
-          answer: "a) River",
-          explanation: "A river is a natural surface water source."
-        },
-        {
-          num: 6,
-          prompt: "Which of these makes the air dirty?",
-          options: ["a) Trees", "b) Smoke from vehicles", "c) Fresh breeze"],
-          answer: "b) Smoke from vehicles",
-          explanation: "Smoke from cars, buses, and factories causes air pollution."
-        },
-        {
-          num: 7,
-          prompt: "We board an aeroplane at the __________.",
-          options: ["a) railway station", "b) seaport", "c) airport"],
-          answer: "c) airport",
-          explanation: "Aeroplanes take off and land at an airport."
-        }
-      ],
-      trueFalse: [
-        {
-          num: 8,
-          prompt: "Air takes up space and has weight.",
-          answer: "True",
-          explanation: "True! An inflated balloon proves air takes up space and has weight."
-        },
-        {
-          num: 9,
-          prompt: "We should leave the tap running while brushing our teeth.",
-          answer: "False",
-          explanation: "False — we must close the tap while brushing to save water."
-        },
-        {
-          num: 10,
-          prompt: "Ships move on land.",
-          answer: "False",
-          explanation: "False — ships sail on water."
-        }
-      ]
-    },
-    sectionB: [
+    sections: [
       {
-        num: 11,
-        prompt: "What is wind?",
-        marks: 2,
-        keywords: ["moving", "air"],
-        modelAnswer: "Moving air is called wind. (2M)"
+        code: "Section A",
+        title: "Write the Meaning",
+        marks: 4,
+        instruction: "Write the meaning of each word in one clear line.",
+        type: "open",
+        items: [
+          {
+            id: "w2_a1",
+            num: 1,
+            prompt: "Cursor",
+            marks: 1,
+            keywords: ["blinking", "line", "type", "text", "position"],
+            modelAnswer: "The blinking vertical line in the document area that shows where typed text will appear."
+          },
+          {
+            id: "w2_a2",
+            num: 2,
+            prompt: "Launch",
+            marks: 1,
+            keywords: ["open", "start", "run", "program"],
+            modelAnswer: "To start or open a computer program or application."
+          },
+          {
+            id: "w2_a3",
+            num: 3,
+            prompt: "Length",
+            marks: 1,
+            keywords: ["long", "size", "measure", "end"],
+            modelAnswer: "How long an object or line is from one end to the other."
+          },
+          {
+            id: "w2_a4",
+            num: 4,
+            prompt: "Width",
+            marks: 1,
+            keywords: ["wide", "broad", "side", "thickness"],
+            modelAnswer: "How wide or broad an object or shape is from side to side."
+          }
+        ]
       },
       {
-        num: 12,
-        prompt: "What is potable water?",
-        marks: 2,
-        keywords: ["clean", "safe", "drink"],
-        modelAnswer: "Water that is clean and safe for drinking is called potable water. (2M)"
+        code: "Section B",
+        title: "True or False",
+        marks: 5,
+        instruction: "Tap T for True or F for False.",
+        type: "tf",
+        items: [
+          {
+            id: "w2_b1",
+            num: 1,
+            prompt: "The Quick Access Toolbar has commands like Save, Undo and Redo.",
+            answer: "T (True)",
+            explanation: "True! Save, Undo, and Redo sit on the Quick Access Toolbar at the top-left."
+          },
+          {
+            id: "w2_b2",
+            num: 2,
+            prompt: "The title bar shows the name of the currently open document.",
+            answer: "T (True)",
+            explanation: "True! The Title bar at the top displays the document's file name."
+          },
+          {
+            id: "w2_b3",
+            num: 3,
+            prompt: "Hold the Alt key with the oval tool to draw a perfect circle.",
+            answer: "F (False)",
+            explanation: "False — you hold the Shift key (not Alt) with the Oval tool to draw a perfect circle."
+          },
+          {
+            id: "w2_b4",
+            num: 4,
+            prompt: "The curve tool is used to draw curved lines like a leaf.",
+            answer: "T (True)",
+            explanation: "True! The Curve tool lets you bend lines smoothly to draw shapes like leaves or waves."
+          },
+          {
+            id: "w2_b5",
+            num: 5,
+            prompt: "The status bar shows the name of the program at the top.",
+            answer: "F (False)",
+            explanation: "False — the Title bar is at the top; the Status bar is at the bottom."
+          }
+        ]
       },
       {
-        num: 13,
-        prompt: "Name one example each of land, air and water transport.",
-        marks: 2,
-        keywords: ["bus", "car", "train", "aeroplane", "helicopter", "ship", "boat"],
-        modelAnswer: "Land: bus / car / train; Air: aeroplane / helicopter; Water: ship / boat."
+        code: "Section C",
+        title: "Multiple Choice Questions",
+        marks: 4,
+        instruction: "Click the correct answer.",
+        type: "mcq",
+        items: [
+          {
+            id: "w2_c1",
+            num: 1,
+            prompt: "What is the default name of a Word document before saving?",
+            options: ["a) Word1", "b) File1", "c) Document1"],
+            answer: "c) Document1",
+            explanation: "MS Word names a new unsaved file 'Document1' by default."
+          },
+          {
+            id: "w2_c2",
+            num: 2,
+            prompt: "Which option is used to zoom in or zoom out of the document?",
+            options: ["a) Zoom Slider", "b) Title Bar", "c) Scroll Bar"],
+            answer: "a) Zoom Slider",
+            explanation: "The Zoom Slider on the bottom-right zooms in (+) or zooms out (-)."
+          },
+          {
+            id: "w2_c3",
+            num: 3,
+            prompt: "Where do we draw in the Paint window?",
+            options: ["a) Drawing area", "b) Title Bar"],
+            answer: "a) Drawing area",
+            explanation: "The large white canvas in the middle of Paint is the Drawing area."
+          },
+          {
+            id: "w2_c4",
+            num: 4,
+            prompt: "Which tool fills colours inside a shape?",
+            options: ["a) Eraser", "b) Fill with colour"],
+            answer: "b) Fill with colour",
+            explanation: "The Fill with colour (paint bucket) tool fills a closed shape with colour."
+          }
+        ]
+      },
+      {
+        code: "Section D",
+        title: "Question and Answer",
+        marks: 7,
+        instruction: "Answer the following questions neatly.",
+        type: "open",
+        items: [
+          {
+            id: "w2_d1",
+            num: 1,
+            prompt: "What can you do using MS Word?",
+            marks: 2,
+            keywords: ["type", "letter", "poem", "story", "edit", "save", "print"],
+            modelAnswer: "Using MS Word, we can type letters, poems, and stories, edit and format text, add pictures, and save or print our work. (2M)"
+          },
+          {
+            id: "w2_d2",
+            num: 2,
+            prompt: "Name any four parts of a Word window.",
+            marks: 2,
+            keywords: ["title", "ribbon", "cursor", "status", "scroll", "quick", "document"],
+            modelAnswer: "Title bar, Ribbon, Quick Access Toolbar, Document area, Cursor, Scroll bars, and Status bar (any four = 2M)."
+          },
+          {
+            id: "w2_d3",
+            num: 3,
+            prompt: "Name any three tools in Paint.",
+            marks: 1,
+            keywords: ["pencil", "eraser", "brush", "fill", "text", "picker", "magnifier", "oval"],
+            modelAnswer: "Pencil tool, Eraser tool, Fill with colour tool, Brushes, Text tool, and Colour picker (any three = 1M)."
+          },
+          {
+            id: "w2_d4",
+            num: 4,
+            prompt: "What is the use of the Eraser tool?",
+            marks: 1,
+            keywords: ["erase", "rub", "remove", "mistake", "part", "drawing"],
+            modelAnswer: "The Eraser tool is used to rub out or remove mistakes and unwanted parts of a drawing. (1M)"
+          },
+          {
+            id: "w2_d5",
+            num: 5,
+            prompt: "Which key do you hold with the oval tool, and what does it draw?",
+            marks: 1,
+            keywords: ["shift", "circle"],
+            modelAnswer: "We hold the Shift key with the Oval tool, and it draws a perfect circle. (1M)"
+          }
+        ]
       }
-    ],
-    sectionC: {
-      type: "odd",
-      heading: "V. Pick the odd one out:",
-      items: [
-        {
-          num: 14,
-          options: ["River", "Lake", "Tap", "Pond"],
-          answer: "Tap",
-          explanation: "River, Lake, and Pond are natural water bodies; a Tap is a man-made fixture."
-        },
-        {
-          num: 15,
-          options: ["Train", "Bus", "Boat", "Bicycle"],
-          answer: "Boat",
-          explanation: "Train, Bus, and Bicycle move on land; a Boat moves on water."
-        },
-        {
-          num: 16,
-          options: ["Smoke", "Dust", "Fresh air", "Fumes"],
-          answer: "Fresh air",
-          explanation: "Smoke, Dust, and Fumes pollute the air; Fresh air is clean!"
-        },
-        {
-          num: 17,
-          options: ["Airport", "Seaport", "Railway station", "School"],
-          answer: "School",
-          explanation: "Airport, Seaport, and Railway station are transport hubs; School is where we learn."
-        }
-      ]
-    }
-  },
-  {
-    id: 3,
-    title: "PRACTICE WORKSHEET – 3",
-    chapters: "Chapters 11–16: Food • Houses • Clothes • Air • Water • Means of Transport (Mixed Revision)",
-    subject: "Environmental Studies",
-    className: "Class II",
-    maxMarks: 20,
-    instructions: "Mixed Revision Challenge! Read each question carefully and do your best.",
-    sectionA: {
-      fillBlanks: [
-        {
-          num: 1,
-          prompt: "Cars, buses and bicycles have __________.",
-          options: ["wheels", "wings"],
-          answer: "wheels",
-          explanation: "Land vehicles roll smoothly on wheels."
-        },
-        {
-          num: 2,
-          prompt: "Air that is not clean is called __________ air.",
-          options: ["polluted", "fresh"],
-          answer: "polluted",
-          explanation: "Air mixed with smoke, dust, and germs is called polluted air."
-        },
-        {
-          num: 3,
-          prompt: "Houses on mountains have __________ roofs.",
-          options: ["sloping", "flat"],
-          answer: "sloping",
-          explanation: "Sloping roofs let rain and snow slide off easily."
-        },
-        {
-          num: 4,
-          prompt: "Boiling water kills __________ present in it.",
-          options: ["germs", "stones"],
-          answer: "germs",
-          explanation: "Boiling kills harmful germs and makes water safe to drink."
-        }
-      ],
-      mcq: [
-        {
-          num: 5,
-          prompt: "Which of the following is a protective food?",
-          options: ["a) Carrot", "b) Butter", "c) Rice"],
-          answer: "a) Carrot",
-          explanation: "Carrot is a vegetable rich in vitamins that protects our body."
-        },
-        {
-          num: 6,
-          prompt: "Which house floats on water?",
-          options: ["a) Igloo", "b) Houseboat", "c) Tent"],
-          answer: "b) Houseboat",
-          explanation: "A houseboat is a wooden house built on a boat that floats on water."
-        },
-        {
-          num: 7,
-          prompt: "Which gas do we breathe in to stay alive?",
-          options: ["a) Smoke", "b) Oxygen", "c) Dust"],
-          answer: "b) Oxygen",
-          explanation: "Oxygen is essential for all humans and animals to breathe."
-        }
-      ],
-      trueFalse: [
-        {
-          num: 8,
-          prompt: "Silk and wool are natural fibres.",
-          answer: "True",
-          explanation: "True! Silk comes from silkworms and wool comes from sheep."
-        },
-        {
-          num: 9,
-          prompt: "Contaminated water is good for health.",
-          answer: "False",
-          explanation: "False — dirty or contaminated water can make us sick."
-        },
-        {
-          num: 10,
-          prompt: "Trains arrive at and leave from seaports.",
-          answer: "False",
-          explanation: "False — trains use railway stations; ships use seaports."
-        }
-      ]
-    },
-    sectionB: [
-      {
-        num: 11,
-        prompt: "What is air pollution?",
-        marks: 2,
-        keywords: ["harmful", "smoke", "dust", "dirty", "fumes"],
-        modelAnswer: "The addition of harmful things like smoke, dust, and fumes to the air is called air pollution. (2M)"
-      },
-      {
-        num: 12,
-        prompt: "Why should we not waste water?",
-        marks: 2,
-        keywords: ["precious", "limited", "drink", "save", "life"],
-        modelAnswer: "Water is precious and limited; wasting it leaves less clean water for drinking and daily use. (2M)"
-      },
-      {
-        num: 13,
-        prompt: "What is a wheel? Name any two vehicles that have wheels.",
-        marks: 2,
-        keywords: ["move", "round", "car", "bus", "bicycle", "train"],
-        modelAnswer: "A wheel is a round object used to make a vehicle move (1M). Any two: car, bus, bicycle, train (1M)."
-      }
-    ],
-    sectionC: {
-      type: "riddle",
-      heading: "V. Who am I? Read the clue and write the answer:",
-      items: [
-        {
-          num: 14,
-          clue: "I carry only goods by rail. I am a __________ train.",
-          accepted: ["goods", "freight"],
-          displayAnswer: "goods / freight",
-          explanation: "Both 'goods' and 'freight' are correct!"
-        },
-        {
-          num: 15,
-          clue: "We board a ship at this place. It is called a __________.",
-          accepted: ["seaport", "port", "harbour", "harbor"],
-          displayAnswer: "seaport",
-          explanation: "Ships dock at a seaport."
-        },
-        {
-          num: 16,
-          clue: "I am a special set of clothes worn for school or work. I am a __________.",
-          accepted: ["uniform"],
-          displayAnswer: "uniform",
-          explanation: "Students wear a school uniform."
-        },
-        {
-          num: 17,
-          clue: "I am rainwater that goes into the ground. I am called __________.",
-          accepted: ["groundwater", "ground water", "underground water"],
-          displayAnswer: "groundwater",
-          explanation: "Rainwater that seeps into the soil becomes groundwater."
-        }
-      ]
-    }
+    ]
   }
 ];
 
-// Application State
-let currentWsIndex = 0;
-let parentMode = false;
-let checkedState = false;
-const responses = [{}, {}, {}]; // Stores answers per worksheet index
-const selfGrades = [{}, {}, {}]; // Stores parent/kid self-grade marks (0, 1, or 2) for Section B
+// State
+let activeWs = 0;
+let parentKeyOn = false;
+let isChecked = false;
+const answers = [{}, {}];
+const manualMarks = [{}, {}];
 
-// DOM References
-const worksheetContainer = document.getElementById("worksheetContainer");
+// DOM Elements
+const worksheetSheet = document.getElementById("worksheetSheet");
 const totalStarsEl = document.getElementById("totalStars");
-const parentToggleBtn = document.getElementById("parentToggleBtn");
-const parentModeLabel = document.getElementById("parentModeLabel");
-const checkAnswersBtn = document.getElementById("checkAnswersBtn");
-const resetSheetBtn = document.getElementById("resetSheetBtn");
-const printSheetBtn = document.getElementById("printSheetBtn");
-const resultBanner = document.getElementById("resultBanner");
-const practiceDateInput = document.getElementById("practiceDate");
+const parentKeyBtn = document.getElementById("parentKeyBtn");
+const parentKeyState = document.getElementById("parentKeyState");
+const checkBtn = document.getElementById("checkBtn");
+const resetBtn = document.getElementById("resetBtn");
+const printBtn = document.getElementById("printBtn");
+const scoreBanner = document.getElementById("scoreBanner");
+const dateInput = document.getElementById("practiceDate");
 
-// Set today's date by default
-if (practiceDateInput) {
-  practiceDateInput.value = new Date().toISOString().split("T")[0];
+if (dateInput) {
+  dateInput.value = new Date().toISOString().split("T")[0];
 }
 
-// Gentle Web Audio chime on check
-function playCheerSound(high = true) {
+function playDing(success = true) {
   try {
     const ctx = new (window.AudioContext || window.webkitAudioContext)();
-    const notes = high ? [523.25, 659.25, 783.99] : [440, 523.25];
-    notes.forEach((freq, idx) => {
+    const notes = success ? [523.25, 659.25, 783.99] : [440, 523.25];
+    notes.forEach((freq, i) => {
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
       osc.type = "triangle";
-      osc.frequency.setValueAtTime(freq, ctx.currentTime + idx * 0.1);
-      gain.gain.setValueAtTime(0.12, ctx.currentTime + idx * 0.1);
-      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + idx * 0.1 + 0.25);
+      osc.frequency.setValueAtTime(freq, ctx.currentTime + i * 0.09);
+      gain.gain.setValueAtTime(0.12, ctx.currentTime + i * 0.09);
+      gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + i * 0.09 + 0.24);
       osc.connect(gain);
       gain.connect(ctx.destination);
-      osc.start(ctx.currentTime + idx * 0.1);
-      osc.stop(ctx.currentTime + idx * 0.1 + 0.25);
+      osc.start(ctx.currentTime + i * 0.09);
+      osc.stop(ctx.currentTime + i * 0.09 + 0.24);
     });
   } catch (_) {}
 }
 
-function normalizeText(str) {
-  return (str || "").toLowerCase().replace(/[^a-z0-9\s]/g, "").trim();
+function cleanStr(s) {
+  return String(s || "")
+    .toLowerCase()
+    .replace(/[^a-z0-9+\s]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
 }
 
-function renderWorksheet() {
-  const ws = WORKSHEETS[currentWsIndex];
-  const wsResp = responses[currentWsIndex];
-  const wsGrades = selfGrades[currentWsIndex];
+function escapeHtml(str) {
+  return String(str || "")
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
+
+function renderSheet() {
+  const ws = WORKSHEETS[activeWs];
+  const resp = answers[activeWs];
+  const marks = manualMarks[activeWs];
 
   let html = `
-    <div class="sheet-header">
-      <div class="sheet-meta-pills">
-        <span class="meta-pill">${ws.className}</span>
-        <span class="meta-pill">${ws.subject}</span>
-        <span class="meta-pill">Max Marks: ${ws.maxMarks}</span>
+    <div class="paper-header">
+      <div class="paper-badges">
+        <span class="paper-badge">Class II</span>
+        <span class="paper-badge">${ws.subject}</span>
+        <span class="paper-badge">Max Marks: ${ws.maxMarks}</span>
       </div>
       <h2>${ws.title}</h2>
-      <p class="sheet-instructions">${ws.chapters} &mdash; ${ws.instructions}</p>
-    </div>
-
-    <!-- SECTION A -->
-    <div class="section-block">
-      <div class="section-banner">
-        <span>SECTION – A (Objective Type)</span>
-        <span>10 Marks</span>
-      </div>
-
-      <div class="sub-heading">
-        <span>I. Fill in the Blanks:</span>
-        <span class="marks-badge">4 × 1 = 4M</span>
-      </div>
-      ${ws.sectionA.fillBlanks.map(q => renderChoiceQuestion(q, wsResp)).join("")}
-
-      <div class="sub-heading">
-        <span>II. Multiple Choice Questions:</span>
-        <span class="marks-badge">3 × 1 = 3M</span>
-      </div>
-      ${ws.sectionA.mcq.map(q => renderChoiceQuestion(q, wsResp)).join("")}
-
-      <div class="sub-heading">
-        <span>III. True or False:</span>
-        <span class="marks-badge">3 × 1 = 3M</span>
-      </div>
-      ${ws.sectionA.trueFalse.map(q => renderChoiceQuestion({ ...q, options: ["True", "False"] }, wsResp)).join("")}
-    </div>
-
-    <!-- SECTION B -->
-    <div class="section-block">
-      <div class="section-banner">
-        <span>SECTION – B (Short Answer Questions)</span>
-        <span>6 Marks</span>
-      </div>
-      <div class="sub-heading">
-        <span>IV. Short Answer Questions:</span>
-        <span class="marks-badge">3 × 2 = 6M</span>
-      </div>
-      ${ws.sectionB.map(q => renderShortAnswerQuestion(q, wsResp, wsGrades)).join("")}
-    </div>
-
-    <!-- SECTION C -->
-    <div class="section-block">
-      <div class="section-banner">
-        <span>SECTION – C (Think &amp; Answer)</span>
-        <span>4 Marks</span>
-      </div>
-      <div class="sub-heading">
-        <span>${ws.sectionC.heading}</span>
-        <span class="marks-badge">4 × 1 = 4M</span>
-      </div>
-      ${renderSectionC(ws.sectionC, wsResp)}
+      <p class="paper-sub">${ws.subtitle}</p>
     </div>
   `;
 
-  worksheetContainer.innerHTML = html;
-  attachDynamicListeners();
-  updateTotalStars();
+  ws.sections.forEach(sec => {
+    html += `
+      <div class="sec-group">
+        <div class="sec-banner">
+          <span>${sec.code}: ${sec.title}</span>
+          <span>${sec.marks} Marks</span>
+        </div>
+        <p class="sec-note">${sec.instruction}</p>
+        ${
+          sec.wordBank
+            ? `<div class="word-bank-hint">💡 Helpful Word Bank: ${sec.wordBank
+                .map(w => `<strong>${w}</strong>`)
+                .join(" &bull; ")}</div>`
+            : ""
+        }
+        ${sec.items.map(item => renderQuestion(sec, item, resp, marks)).join("")}
+      </div>
+    `;
+  });
+
+  worksheetSheet.innerHTML = html;
+  bindInputs();
+  refreshTotalStars();
 }
 
-function renderChoiceQuestion(q, wsResp) {
-  const userAns = wsResp[q.num];
-  let statusClass = "";
-  let feedbackHtml = "";
+function renderQuestion(sec, item, resp, marks) {
+  if (sec.type === "mcq" || sec.type === "tf") {
+    const options = sec.type === "tf" ? ["T (True)", "F (False)"] : item.options;
+    const chosen = resp[item.id];
+    let stateClass = "";
+    let fbHtml = "";
 
-  if (checkedState) {
-    if (userAns === q.answer) {
-      statusClass = "correct";
-      feedbackHtml = `<div class="feedback-msg ok">✅ Awesome! ${q.explanation}</div>`;
-    } else {
-      statusClass = "incorrect";
-      feedbackHtml = `<div class="feedback-msg err">💡 Correct answer: <strong>${q.answer}</strong>. ${q.explanation}</div>`;
+    if (isChecked) {
+      if (chosen === item.answer) {
+        stateClass = "correct";
+        fbHtml = `<div class="fb-line ok">✅ Great job! ${item.explanation}</div>`;
+      } else {
+        stateClass = "incorrect";
+        fbHtml = `<div class="fb-line err">💡 Correct answer: <strong>${item.answer}</strong>. ${item.explanation}</div>`;
+      }
+    } else if (parentKeyOn) {
+      fbHtml = `<div class="model-box">🔑 <strong>Answer Key:</strong> ${item.answer}</div>`;
     }
-  } else if (parentMode) {
-    feedbackHtml = `<div class="model-answer-box">🔑 <strong>Answer Key:</strong> ${q.answer}</div>`;
+
+    return `
+      <div class="q-box ${stateClass}">
+        <div class="q-prompt"><span class="q-badge">${item.num}</span> ${item.prompt}</div>
+        <div class="choices-row">
+          ${options
+            .map(
+              opt =>
+                `<button type="button" class="opt-btn ${chosen === opt ? "selected" : ""}" data-choice-id="${item.id}" data-val="${escapeHtml(opt)}">${opt}</button>`
+            )
+            .join("")}
+        </div>
+        ${fbHtml}
+      </div>
+    `;
   }
 
-  return `
-    <div class="q-card ${statusClass}">
-      <div class="q-text"><span class="q-num">${q.num}</span> ${q.prompt}</div>
-      <div class="option-group">
-        ${q.options
-          .map(opt => {
-            const selected = userAns === opt ? "selected" : "";
-            return `<button type="button" class="choice-btn ${selected}" data-q="${q.num}" data-val="${escapeHtml(opt)}">${opt}</button>`;
-          })
+  if (sec.type === "fill") {
+    const val = resp[item.id] || "";
+    const norm = cleanStr(val);
+    const matched = item.accepted.some(acc => norm === cleanStr(acc));
+    let stateClass = "";
+    let fbHtml = "";
+
+    if (isChecked) {
+      if (matched) {
+        stateClass = "correct";
+        fbHtml = `<div class="fb-line ok">✅ Spot on! ${item.explanation}</div>`;
+      } else {
+        stateClass = "incorrect";
+        fbHtml = `<div class="fb-line err">💡 Expected answer: <strong>${item.displayAnswer}</strong>. ${item.explanation}</div>`;
+      }
+    } else if (parentKeyOn) {
+      fbHtml = `<div class="model-box">🔑 <strong>Answer Key:</strong> ${item.displayAnswer}</div>`;
+    }
+
+    return `
+      <div class="q-box ${stateClass}">
+        <div class="q-prompt"><span class="q-badge">${item.num}</span> ${item.prompt}</div>
+        <input type="text" class="blank-input" data-fill-id="${item.id}" value="${escapeHtml(val)}" placeholder="Type missing word..." />
+        ${fbHtml}
+      </div>
+    `;
+  }
+
+  // Open-ended questions (Hard Words, Write the Meaning, Question & Answer)
+  const showModel = isChecked || parentKeyOn;
+  const boxClass = isChecked ? "review-mode" : "";
+  const curMark = marks[item.id];
+  const maxM = item.marks || 1;
+  const markOptions = [];
+  for (let m = maxM; m >= 0; m--) markOptions.push(m);
+
+  let inputHtml = "";
+  if (item.steps) {
+    const stepVals = Array.isArray(resp[item.id]) ? resp[item.id] : ["", "", ""];
+    const romans = ["i)", "ii)", "iii)"];
+    inputHtml = `
+      <div class="steps-stack">
+        ${romans
+          .map(
+            (r, idx) => `
+          <div class="step-row">
+            <span class="step-roman">${r}</span>
+            <input type="text" class="step-input" data-step-id="${item.id}" data-step-idx="${idx}" value="${escapeHtml(stepVals[idx] || "")}" placeholder="Write step ${idx + 1}..." />
+          </div>
+        `
+          )
           .join("")}
       </div>
-      ${feedbackHtml}
-    </div>
-  `;
-}
-
-function renderShortAnswerQuestion(q, wsResp, wsGrades) {
-  const userVal = wsResp[q.num] || "";
-  const currentMark = wsGrades[q.num];
-  const showModel = checkedState || parentMode;
-  const cardClass = checkedState ? "self-check" : "";
-
-  // Auto-suggest marks based on keyword match when checked
-  let suggestedNote = "";
-  if (checkedState) {
-    const norm = normalizeText(userVal);
-    const hits = q.keywords.filter(kw => norm.includes(kw)).length;
-    suggestedNote =
-      userVal.trim().length === 0
-        ? "✍️ Try writing your answer in the box above, then compare with the model answer!"
-        : hits >= 2
-        ? "🌟 Great keywords spotted! Compare with the model answer and pick your marks below:"
-        : "👍 Good effort! Compare your sentence with the model answer below:";
+    `;
+  } else {
+    const val = resp[item.id] || "";
+    inputHtml = `<textarea class="answer-textarea" rows="2" data-open-id="${item.id}" placeholder="Write your answer neatly here...">${escapeHtml(val)}</textarea>`;
   }
 
   return `
-    <div class="q-card ${cardClass}">
-      <div class="q-text"><span class="q-num">${q.num}</span> ${q.prompt} <small>(${q.marks} Marks)</small></div>
-      <textarea class="short-answer-input" rows="2" data-text-q="${q.num}" placeholder="Type your answer neatly here...">${escapeHtml(userVal)}</textarea>
+    <div class="q-box ${boxClass}">
+      <div class="q-prompt">
+        <span class="q-badge">${item.num}</span> ${item.prompt}
+        <span class="marks-pill">${maxM} ${maxM === 1 ? "Mark" : "Marks"}</span>
+      </div>
+      ${inputHtml}
       ${
         showModel
-          ? `<div class="model-answer-box">
-              <strong>📘 Model Answer:</strong> ${q.modelAnswer}
+          ? `<div class="model-box">
+              <strong>📘 Model Answer:</strong> ${item.modelAnswer}
               ${
-                checkedState
-                  ? `<div style="margin-top:0.35rem;font-weight:700;">${suggestedNote}</div>
-                     <div class="self-grade-row">
-                       <span>Self / Parent Score:</span>
-                       ${[2, 1, 0]
-                         .map(
-                           m =>
-                             `<button type="button" class="self-grade-btn ${currentMark === m ? "active" : ""}" data-grade-q="${q.num}" data-mark="${m}">${m} / 2 Marks</button>`
-                         )
-                         .join("")}
-                     </div>`
+                isChecked
+                  ? `<div class="grade-bar">
+                      <span><strong>Self / Parent Score:</strong></span>
+                      ${markOptions
+                        .map(
+                          m =>
+                            `<button type="button" class="grade-chip ${curMark === m ? "active" : ""}" data-mark-id="${item.id}" data-mark-val="${m}">${m} / ${maxM}</button>`
+                        )
+                        .join("")}
+                    </div>`
                   : ""
               }
             </div>`
@@ -607,265 +595,139 @@ function renderShortAnswerQuestion(q, wsResp, wsGrades) {
   `;
 }
 
-function renderSectionC(secC, wsResp) {
-  if (secC.type === "match") {
-    return secC.items
-      .map(item => {
-        const userAns = wsResp[item.num] || "";
-        let statusClass = "";
-        let feedbackHtml = "";
-        if (checkedState) {
-          if (userAns === item.answer) {
-            statusClass = "correct";
-            feedbackHtml = `<div class="feedback-msg ok">✅ Spot on! ${item.explanation}</div>`;
-          } else {
-            statusClass = "incorrect";
-            const rightObj = secC.choices.find(c => c.value === item.answer);
-            feedbackHtml = `<div class="feedback-msg err">💡 Correct match: <strong>${rightObj.label}</strong></div>`;
-          }
-        } else if (parentMode) {
-          const rightObj = secC.choices.find(c => c.value === item.answer);
-          feedbackHtml = `<div class="model-answer-box">🔑 <strong>Answer Key:</strong> ${rightObj.label}</div>`;
-        }
-
-        return `
-          <div class="q-card ${statusClass}">
-            <div class="match-grid">
-              <div class="match-left"><span class="q-num">${item.num}</span> ${item.left}</div>
-              <select class="match-select" data-match-q="${item.num}">
-                <option value="">-- Choose matching letter --</option>
-                ${secC.choices
-                  .map(
-                    ch =>
-                      `<option value="${ch.value}" ${userAns === ch.value ? "selected" : ""}>${ch.label}</option>`
-                  )
-                  .join("")}
-              </select>
-            </div>
-            ${feedbackHtml}
-          </div>
-        `;
-      })
-      .join("");
-  }
-
-  if (secC.type === "odd") {
-    return secC.items
-      .map(item =>
-        renderChoiceQuestion(
-          {
-            num: item.num,
-            prompt: "Tap the odd one out:",
-            options: item.options,
-            answer: item.answer,
-            explanation: item.explanation
-          },
-          wsResp
-        )
-      )
-      .join("");
-  }
-
-  if (secC.type === "riddle") {
-    return secC.items
-      .map(item => {
-        const userAns = wsResp[item.num] || "";
-        const normUser = normalizeText(userAns);
-        const isRight = item.accepted.some(acc => normUser === acc || normUser.includes(acc));
-        let statusClass = "";
-        let feedbackHtml = "";
-
-        if (checkedState) {
-          if (isRight) {
-            statusClass = "correct";
-            feedbackHtml = `<div class="feedback-msg ok">✅ Correct! ${item.explanation}</div>`;
-          } else {
-            statusClass = "incorrect";
-            feedbackHtml = `<div class="feedback-msg err">💡 Answer: <strong>${item.displayAnswer}</strong>. ${item.explanation}</div>`;
-          }
-        } else if (parentMode) {
-          feedbackHtml = `<div class="model-answer-box">🔑 <strong>Answer Key:</strong> ${item.displayAnswer}</div>`;
-        }
-
-        return `
-          <div class="q-card ${statusClass}">
-            <div class="q-text"><span class="q-num">${item.num}</span> ${item.clue}</div>
-            <input type="text" class="inline-text-input" data-riddle-q="${item.num}" value="${escapeHtml(userAns)}" placeholder="Type your answer..." />
-            ${feedbackHtml}
-          </div>
-        `;
-      })
-      .join("");
-  }
-  return "";
-}
-
-function attachDynamicListeners() {
-  // Choice buttons (Fill in blanks, MCQ, True/False, Odd one out)
-  document.querySelectorAll(".choice-btn").forEach(btn => {
+function bindInputs() {
+  document.querySelectorAll("[data-choice-id]").forEach(btn => {
     btn.addEventListener("click", () => {
-      const qNum = Number(btn.dataset.q);
-      responses[currentWsIndex][qNum] = btn.dataset.val;
-      renderWorksheet();
+      answers[activeWs][btn.dataset.choiceId] = btn.dataset.val;
+      renderSheet();
     });
   });
 
-  // Short answer textareas
-  document.querySelectorAll("[data-text-q]").forEach(area => {
-    area.addEventListener("input", () => {
-      const qNum = Number(area.dataset.textQ);
-      responses[currentWsIndex][qNum] = area.value;
-    });
-  });
-
-  // Self-grade buttons for Section B
-  document.querySelectorAll("[data-grade-q]").forEach(btn => {
-    btn.addEventListener("click", () => {
-      const qNum = Number(btn.dataset.gradeQ);
-      const mark = Number(btn.dataset.mark);
-      selfGrades[currentWsIndex][qNum] = mark;
-      renderWorksheet();
-      showScoreSummary();
-    });
-  });
-
-  // Match dropdowns
-  document.querySelectorAll("[data-match-q]").forEach(sel => {
-    sel.addEventListener("change", () => {
-      const qNum = Number(sel.dataset.matchQ);
-      responses[currentWsIndex][qNum] = sel.value;
-      renderWorksheet();
-    });
-  });
-
-  // Riddle inputs
-  document.querySelectorAll("[data-riddle-q]").forEach(inp => {
+  document.querySelectorAll("[data-fill-id]").forEach(inp => {
     inp.addEventListener("input", () => {
-      const qNum = Number(inp.dataset.riddleQ);
-      responses[currentWsIndex][qNum] = inp.value;
+      answers[activeWs][inp.dataset.fillId] = inp.value;
+    });
+  });
+
+  document.querySelectorAll("[data-open-id]").forEach(area => {
+    area.addEventListener("input", () => {
+      answers[activeWs][area.dataset.openId] = area.value;
+    });
+  });
+
+  document.querySelectorAll("[data-step-id]").forEach(inp => {
+    inp.addEventListener("input", () => {
+      const id = inp.dataset.stepId;
+      const idx = Number(inp.dataset.stepIdx);
+      if (!Array.isArray(answers[activeWs][id])) {
+        answers[activeWs][id] = ["", "", ""];
+      }
+      answers[activeWs][id][idx] = inp.value;
+    });
+  });
+
+  document.querySelectorAll("[data-mark-id]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      manualMarks[activeWs][btn.dataset.markId] = Number(btn.dataset.markVal);
+      renderSheet();
+      showScoreBanner();
     });
   });
 }
 
-function calculateWorksheetScore(wsIdx) {
+function computeScore(wsIdx) {
   const ws = WORKSHEETS[wsIdx];
-  const wsResp = responses[wsIdx];
-  const wsGrades = selfGrades[wsIdx];
-  let autoScore = 0;
+  const resp = answers[wsIdx];
+  const marks = manualMarks[wsIdx];
+  let total = 0;
 
-  // Section A (10 marks)
-  ws.sectionA.fillBlanks.forEach(q => {
-    if (wsResp[q.num] === q.answer) autoScore += 1;
-  });
-  ws.sectionA.mcq.forEach(q => {
-    if (wsResp[q.num] === q.answer) autoScore += 1;
-  });
-  ws.sectionA.trueFalse.forEach(q => {
-    if (wsResp[q.num] === q.answer) autoScore += 1;
-  });
-
-  // Section B (up to 6 marks via self/parent check, auto-initialize if user typed good keywords)
-  let secBScore = 0;
-  ws.sectionB.forEach(q => {
-    if (typeof wsGrades[q.num] === "number") {
-      secBScore += wsGrades[q.num];
-    } else if (checkedState) {
-      const norm = normalizeText(wsResp[q.num] || "");
-      const hits = q.keywords.filter(kw => norm.includes(kw)).length;
-      const autoEst = hits >= 2 ? 2 : hits === 1 ? 1 : 0;
-      wsGrades[q.num] = autoEst;
-      secBScore += autoEst;
-    }
-  });
-
-  // Section C (4 marks)
-  if (ws.sectionC.type === "match" || ws.sectionC.type === "odd") {
-    ws.sectionC.items.forEach(item => {
-      if (wsResp[item.num] === item.answer) autoScore += 1;
-    });
-  } else if (ws.sectionC.type === "riddle") {
-    ws.sectionC.items.forEach(item => {
-      const normUser = normalizeText(wsResp[item.num] || "");
-      if (item.accepted.some(acc => normUser === acc || normUser.includes(acc))) {
-        autoScore += 1;
+  ws.sections.forEach(sec => {
+    sec.items.forEach(item => {
+      if (sec.type === "mcq" || sec.type === "tf") {
+        if (resp[item.id] === item.answer) total += 1;
+      } else if (sec.type === "fill") {
+        const norm = cleanStr(resp[item.id] || "");
+        if (item.accepted.some(acc => norm === cleanStr(acc))) total += 1;
+      } else if (sec.type === "open") {
+        if (typeof marks[item.id] === "number") {
+          total += marks[item.id];
+        } else if (isChecked) {
+          const rawText = Array.isArray(resp[item.id]) ? resp[item.id].join(" ") : (resp[item.id] || "");
+          const norm = cleanStr(rawText);
+          const hits = item.keywords.filter(kw => norm.includes(kw)).length;
+          const est = hits >= 2 ? item.marks : hits === 1 ? Math.max(1, Math.floor(item.marks / 2)) : 0;
+          marks[item.id] = est;
+          total += est;
+        }
       }
     });
-  }
-
-  return autoScore + secBScore;
-}
-
-function updateTotalStars() {
-  let total = 0;
-  WORKSHEETS.forEach((_, idx) => {
-    total += calculateWorksheetScore(idx);
   });
-  totalStarsEl.textContent = total;
+
+  return total;
 }
 
-function showScoreSummary() {
-  const score = calculateWorksheetScore(currentWsIndex);
-  const name = (document.getElementById("studentName").value || "Superstar").trim();
-  const emoji = score >= 17 ? "🏆" : score >= 12 ? "🌟" : "💪";
-  resultBanner.classList.remove("hidden");
-  resultBanner.innerHTML = `
-    <h3>${emoji} Great Job, ${escapeHtml(name)}! Score: ${score} / 20 Marks</h3>
-    <p>You earned ${score} Stars on ${WORKSHEETS[currentWsIndex].title}! Review any highlighted hints above or adjust Section B marks with a parent.</p>
+function refreshTotalStars() {
+  let sum = 0;
+  WORKSHEETS.forEach((_, idx) => {
+    sum += computeScore(idx);
+  });
+  totalStarsEl.textContent = sum;
+}
+
+function showScoreBanner() {
+  const sc = computeScore(activeWs);
+  const student = (document.getElementById("studentName").value || "Champion").trim();
+  const icon = sc >= 17 ? "🏆" : sc >= 12 ? "🌟" : "💪";
+  scoreBanner.classList.remove("hidden");
+  scoreBanner.innerHTML = `
+    <h3>${icon} Well Done, ${escapeHtml(student)}! Score: ${sc} / 20 Marks</h3>
+    <p>You earned ${sc} Stars on ${WORKSHEETS[activeWs].title}! Review the green/red hints above or confirm written marks with a parent.</p>
   `;
-  updateTotalStars();
+  refreshTotalStars();
 }
 
-function escapeHtml(str) {
-  return String(str)
-    .replace(/&/g, "&amp;")
-    .replace(/</g, "&lt;")
-    .replace(/>/g, "&gt;")
-    .replace(/"/g, "&quot;");
-}
-
-// Worksheet Tabs
+// Tab switching
 document.querySelectorAll(".ws-tab").forEach(tab => {
   tab.addEventListener("click", () => {
     document.querySelectorAll(".ws-tab").forEach(t => t.classList.remove("active"));
     tab.classList.add("active");
-    currentWsIndex = Number(tab.dataset.ws);
-    checkedState = false;
-    resultBanner.classList.add("hidden");
-    renderWorksheet();
+    activeWs = Number(tab.dataset.ws);
+    isChecked = false;
+    scoreBanner.classList.add("hidden");
+    renderSheet();
   });
 });
 
-// Parent / Teacher Answer Key Toggle
-parentToggleBtn.addEventListener("click", () => {
-  parentMode = !parentMode;
-  parentModeLabel.textContent = parentMode ? "ON" : "OFF";
-  parentToggleBtn.classList.toggle("active", parentMode);
-  renderWorksheet();
+// Parent Answer Key toggle
+parentKeyBtn.addEventListener("click", () => {
+  parentKeyOn = !parentKeyOn;
+  parentKeyState.textContent = parentKeyOn ? "ON" : "OFF";
+  parentKeyBtn.classList.toggle("active", parentKeyOn);
+  renderSheet();
 });
 
-// Check Answers
-checkAnswersBtn.addEventListener("click", () => {
-  checkedState = true;
-  renderWorksheet();
-  showScoreSummary();
-  const score = calculateWorksheetScore(currentWsIndex);
-  playCheerSound(score >= 12);
-  resultBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
+// Check answers
+checkBtn.addEventListener("click", () => {
+  isChecked = true;
+  renderSheet();
+  showScoreBanner();
+  playDing(computeScore(activeWs) >= 12);
+  scoreBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
 });
 
-// Reset Active Worksheet
-resetSheetBtn.addEventListener("click", () => {
-  responses[currentWsIndex] = {};
-  selfGrades[currentWsIndex] = {};
-  checkedState = false;
-  resultBanner.classList.add("hidden");
-  renderWorksheet();
+// Reset worksheet
+resetBtn.addEventListener("click", () => {
+  answers[activeWs] = {};
+  manualMarks[activeWs] = {};
+  isChecked = false;
+  scoreBanner.classList.add("hidden");
+  renderSheet();
 });
 
-// Print Worksheet
-printSheetBtn.addEventListener("click", () => {
+// Print worksheet
+printBtn.addEventListener("click", () => {
   window.print();
 });
 
-// Initial Render
-renderWorksheet();
+// Initial render
+renderSheet();

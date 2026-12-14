@@ -3,83 +3,83 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Class II EVS Interactive Practice Studio</title>
+  <title>Computer Science Practice Studio | MS Word 2021 &amp; Draw with Paint</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="app-container">
-    <!-- Top Header -->
-    <header class="top-banner">
-      <div class="banner-left">
-        <span class="mascot" aria-hidden="true">🦉</span>
+  <div class="app-shell">
+    <!-- Top Banner -->
+    <header class="hero-banner">
+      <div class="hero-left">
+        <div class="mascot-box" aria-hidden="true">💻</div>
         <div>
-          <h1>Class II EVS Practice Studio</h1>
-          <p class="subtitle">Interactive Practice Worksheets &bull; Chapters 11 to 16</p>
+          <h1>Computer Science Practice Studio</h1>
+          <p class="hero-sub">Lesson 5: MS Word 2021 &bull; Lesson 6: Draw with Paint</p>
         </div>
       </div>
-      <div class="banner-right">
-        <div class="star-counter" title="Total Stars Earned">
+
+      <div class="hero-right">
+        <div class="star-badge" title="Total Stars Earned">
           <span>⭐</span>
           <strong id="totalStars">0</strong>
           <small>Stars</small>
         </div>
-        <button id="parentToggleBtn" class="parent-btn" title="Show or Hide Answer Key for Parent/Teacher">
-          🔑 Parent Key: <span id="parentModeLabel">OFF</span>
+        <button type="button" id="parentKeyBtn" class="parent-toggle" title="Show or Hide Answer Key for Parent / Teacher">
+          🔑 Parent Key: <span id="parentKeyState">OFF</span>
         </button>
       </div>
     </header>
 
-    <!-- Student Details & Worksheet Selector -->
-    <section class="control-deck">
-      <div class="student-strip">
-        <div class="input-chip">
-          <label for="studentName">👧 Student Name:</label>
-          <input type="text" id="studentName" placeholder="Enter your name" />
+    <!-- Student Details & Worksheet Switcher -->
+    <section class="control-card">
+      <div class="student-grid">
+        <div class="field-chip">
+          <label for="studentName">👧 Name:</label>
+          <input type="text" id="studentName" placeholder="Enter student name" />
         </div>
-        <div class="input-chip">
+        <div class="field-chip">
+          <label for="studentClass">🏫 Class / Sec:</label>
+          <input type="text" id="studentClass" value="Class II" />
+        </div>
+        <div class="field-chip">
           <label for="rollNo">🏷️ Roll No:</label>
-          <input type="text" id="rollNo" placeholder="e.g. 12" />
+          <input type="text" id="rollNo" placeholder="e.g. 14" />
         </div>
-        <div class="input-chip">
+        <div class="field-chip">
           <label for="practiceDate">📅 Date:</label>
           <input type="date" id="practiceDate" />
         </div>
       </div>
 
-      <nav class="worksheet-tabs" aria-label="Choose Practice Worksheet">
-        <button class="ws-tab active" data-ws="0">
-          <span class="tab-badge">Worksheet 1</span>
-          <strong>Food • Houses • Clothes</strong>
-          <small>Chapters 11, 12 &amp; 13 &bull; 20 Marks</small>
+      <nav class="ws-switcher" aria-label="Select Computer Science Worksheet">
+        <button type="button" class="ws-tab active" data-ws="0">
+          <span class="pill-tag">Worksheet 1</span>
+          <strong>Hard Words • Fill Blanks • MCQs • Q&amp;A</strong>
+          <small>Lessons 5 &amp; 6: MS Word 2021 &amp; Draw with Paint &bull; 20 Marks</small>
         </button>
-        <button class="ws-tab" data-ws="1">
-          <span class="tab-badge">Worksheet 2</span>
-          <strong>Air • Water • Transport</strong>
-          <small>Chapters 14, 15 &amp; 16 &bull; 20 Marks</small>
-        </button>
-        <button class="ws-tab" data-ws="2">
-          <span class="tab-badge">Worksheet 3</span>
-          <strong>Mixed Revision Challenge</strong>
-          <small>Chapters 11–16 &bull; 20 Marks</small>
+        <button type="button" class="ws-tab" data-ws="1">
+          <span class="pill-tag">Worksheet 2</span>
+          <strong>Word Meanings • True/False • MCQs • Q&amp;A</strong>
+          <small>Lessons 5 &amp; 6: MS Word 2021 &amp; Draw with Paint &bull; 20 Marks</small>
         </button>
       </nav>
     </section>
 
-    <!-- Active Worksheet Area -->
-    <main id="worksheetContainer" class="worksheet-sheet"></main>
+    <!-- Active Worksheet Paper -->
+    <main id="worksheetSheet" class="worksheet-paper"></main>
 
-    <!-- Action Footer -->
-    <footer class="sheet-actions">
-      <button id="checkAnswersBtn" class="btn-primary">🌟 Check My Answers!</button>
-      <button id="resetSheetBtn" class="btn-secondary">🔄 Clear &amp; Try Again</button>
-      <button id="printSheetBtn" class="btn-outline">🖨️ Print Worksheet</button>
+    <!-- Bottom Action Buttons -->
+    <footer class="action-bar">
+      <button type="button" id="checkBtn" class="btn-check">🌟 Check My Answers!</button>
+      <button type="button" id="resetBtn" class="btn-reset">🔄 Clear &amp; Try Again</button>
+      <button type="button" id="printBtn" class="btn-print">🖨️ Print Worksheet</button>
     </footer>
 
-    <!-- Results Banner -->
-    <section id="resultBanner" class="result-banner hidden" aria-live="polite"></section>
+    <!-- Score Summary Banner -->
+    <section id="scoreBanner" class="score-banner hidden" aria-live="polite"></section>
   </div>
 
   <script src="script.js"></script>
