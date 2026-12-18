@@ -1,384 +1,455 @@
-// Computer Science Interactive Practice Studio
-// Digitises both enclosed Class II Computer Science Worksheets (Lessons 5 & 6: MS Word 2021 & Draw with Paint)
+// Class II English PA-3 Practice Studio
+// Complete digitisation of Practice Worksheets 1, 2 & 3 (20 Marks each)
 
 const WORKSHEETS = [
   {
     id: 1,
-    title: "Computer Science Worksheet – 1",
-    subtitle: "Lesson 5: MS Word 2021 and Lesson 6: Draw with Paint",
-    subject: "Computer Science",
-    maxMarks: 20,
-    sections: [
+    title: "Practice Worksheet – 1",
+    subtitle: "Periodic Assessment-3 Practice • Class II English • Max Marks: 20",
+    picQuestions: [
       {
-        code: "Section A",
-        title: "Hard Words",
-        marks: 4,
-        instruction: "Write one neat line about each computer word.",
-        type: "open",
-        items: [
-          {
-            id: "w1_a1",
-            num: 1,
-            prompt: "Document",
-            marks: 1,
-            keywords: ["file", "work", "type", "text", "page", "word"],
-            modelAnswer: "A document is a file created in MS Word where we type text, letters, or stories."
-          },
-          {
-            id: "w1_a2",
-            num: 2,
-            prompt: "Toolbar",
-            marks: 1,
-            keywords: ["icon", "button", "command", "quick", "save", "undo"],
-            modelAnswer: "A toolbar is a bar with small icons/buttons for quick commands like Save, Undo, and Redo."
-          },
-          {
-            id: "w1_a3",
-            num: 3,
-            prompt: "Ribbon",
-            marks: 1,
-            keywords: ["top", "tab", "group", "command", "tool"],
-            modelAnswer: "The Ribbon is the wide band at the top of the window that holds tabs and command groups."
-          },
-          {
-            id: "w1_a4",
-            num: 4,
-            prompt: "Shortcut",
-            marks: 1,
-            keywords: ["key", "keyboard", "fast", "quick", "ctrl"],
-            modelAnswer: "A shortcut is a combination of keyboard keys (such as Ctrl + S) used to perform a task quickly."
-          }
-        ]
+        num: 1,
+        visual: "🐸 🐸",
+        options: ["frog", "frogs"],
+        answer: "frogs",
+        explanation: "There are two frogs in the picture, so we use the plural word 'frogs'!"
       },
       {
-        code: "Section B",
-        title: "Fill in the Blanks",
-        marks: 5,
-        instruction: "Type the missing word in each blank (use the Helpful Word Bank if needed!).",
-        wordBank: ["software", "cursor", "Ctrl + S", "MS Paint", "Shift"],
-        type: "fill",
-        items: [
-          {
-            id: "w1_b1",
-            num: 1,
-            prompt: "MS Word is the most widely used word-processing ______________________.",
-            accepted: ["software", "program", "application"],
-            displayAnswer: "software",
-            explanation: "MS Word is a word-processing software."
-          },
-          {
-            id: "w1_b2",
-            num: 2,
-            prompt: "The blinking vertical line in the document area is called the ______________________.",
-            accepted: ["cursor", "insertion point"],
-            displayAnswer: "cursor",
-            explanation: "The blinking vertical line shows where your typed text will appear—it is called the cursor."
-          },
-          {
-            id: "w1_b3",
-            num: 3,
-            prompt: "The keyboard shortcut to save a document is ______________________.",
-            accepted: ["ctrl + s", "ctrl+s", "ctrls", "control + s", "control+s"],
-            displayAnswer: "Ctrl + S",
-            explanation: "Pressing Ctrl + S saves your document right away."
-          },
-          {
-            id: "w1_b4",
-            num: 4,
-            prompt: "______________________ is a program used to draw and colour pictures.",
-            accepted: ["ms paint", "paint", "microsoft paint"],
-            displayAnswer: "MS Paint (Paint)",
-            explanation: "MS Paint is a drawing and colouring program in Windows."
-          },
-          {
-            id: "w1_b5",
-            num: 5,
-            prompt: "Hold the ______________________ key with the oval tool to draw a perfect circle.",
-            accepted: ["shift", "shift key"],
-            displayAnswer: "Shift",
-            explanation: "Holding the Shift key while dragging the Oval tool draws a perfect circle."
-          }
-        ]
+        num: 2,
+        visual: "⚽ ⚽ ⚽",
+        options: ["ball", "balls"],
+        answer: "balls",
+        explanation: "There are three footballs, so the correct word is 'balls'!"
       },
       {
-        code: "Section C",
-        title: "Multiple Choice Questions",
-        marks: 4,
-        instruction: "Click the correct answer.",
-        type: "mcq",
-        items: [
-          {
-            id: "w1_c1",
-            num: 1,
-            prompt: "Which software is used for typing letters, poems and stories?",
-            options: ["a) MS Paint", "b) MS Word", "c) Calculator"],
-            answer: "b) MS Word",
-            explanation: "MS Word is designed for typing and formatting text documents like letters, poems, and stories."
-          },
-          {
-            id: "w1_c2",
-            num: 2,
-            prompt: "Which bar is located at the very bottom of the window?",
-            options: ["a) Title bar", "b) Status bar", "c) Ribbon"],
-            answer: "b) Status bar",
-            explanation: "The Status bar sits at the bottom of the window and shows page count, word count, and zoom."
-          },
-          {
-            id: "w1_c3",
-            num: 3,
-            prompt: "Who made the first Windows Paint?",
-            options: ["a) Bill Gates", "b) Dan McCabe"],
-            answer: "b) Dan McCabe",
-            explanation: "Dan McCabe created the first version of Windows Paint (Paintbrush)."
-          },
-          {
-            id: "w1_c4",
-            num: 4,
-            prompt: "Which tool copies a colour from a picture?",
-            options: ["a) Brushes", "b) Colour picker"],
-            answer: "b) Colour picker",
-            explanation: "The Colour picker (eyedropper) copies any colour from your drawing."
-          }
-        ]
-      },
-      {
-        code: "Section D",
-        title: "Question and Answer",
-        marks: 7,
-        instruction: "Write clear answers in complete sentences.",
-        type: "open",
-        items: [
-          {
-            id: "w1_d1",
-            num: 1,
-            prompt: "What is a word processor?",
-            marks: 2,
-            keywords: ["software", "program", "type", "edit", "text", "document"],
-            modelAnswer: "A word processor is a computer software used to type, edit, format, and save text documents like letters and stories. (2M)"
-          },
-          {
-            id: "w1_d2",
-            num: 2,
-            prompt: "How do you save your work in MS Word? Write the steps.",
-            marks: 3,
-            steps: 3,
-            keywords: ["file", "save", "name", "type", "click"],
-            modelAnswer: "i) Click on the File tab (or Save icon).  ii) Choose a location and type a file name.  iii) Click on the Save button. (3M)"
-          },
-          {
-            id: "w1_d3",
-            num: 3,
-            prompt: "What is Paint?",
-            marks: 1,
-            keywords: ["program", "software", "draw", "colour", "color", "picture"],
-            modelAnswer: "Paint (MS Paint) is a simple graphics program used to draw, colour, and edit pictures on a computer. (1M)"
-          },
-          {
-            id: "w1_d4",
-            num: 4,
-            prompt: "What is the use of the Crop tool?",
-            marks: 1,
-            keywords: ["cut", "keep", "selected", "remove", "unwanted", "part"],
-            modelAnswer: "The Crop tool keeps only the selected part of a picture and removes the unwanted outer area. (1M)"
-          }
-        ]
+        num: 3,
+        visual: "👕",
+        options: ["shirt", "shirts"],
+        answer: "shirt",
+        explanation: "There is only one shirt, so we use the singular word 'shirt'!"
       }
-    ]
+    ],
+    story: {
+      title: "Kavi and the Football Match",
+      text: "Kavi plays football with his friends every Saturday. Today, his team is playing against the Red team. At half-time, the score is 1-1. Kavi feels worried. Coach Sam gives a short pep talk. "Keep calm and play together," says Coach Sam. In the second half, Kavi dribbles the ball and passes it to Rohan. Rohan kicks the ball into the goal. Kavi's team wins the match 2-1. Everyone beams with joy."
+    },
+    storyQuestions: [
+      {
+        num: 4,
+        prompt: "Who gives the pep talk to the team?",
+        options: ["a. Kavi", "b. Coach Sam", "c. Rohan", "d. The Red team"],
+        answer: "b. Coach Sam",
+        explanation: "Coach Sam says, 'Keep calm and play together.'"
+      },
+      {
+        num: 5,
+        prompt: "What does Kavi do in the second half?",
+        options: [
+          "a. He goes home.",
+          "b. He sits on the bench.",
+          "c. He dribbles the ball and passes it.",
+          "d. He throws the ball away."
+        ],
+        answer: "c. He dribbles the ball and passes it.",
+        explanation: "In the second half, Kavi dribbles the ball and passes it to Rohan."
+      },
+      {
+        num: 6,
+        prompt: "Kavi's team loses the match. True or False?",
+        options: ["a. True", "b. False"],
+        answer: "b. False",
+        explanation: "False! Kavi's team wins the match 2-1."
+      }
+    ],
+    wordBank: ["opponents", "dribbling", "pep talk", "beamed"],
+    fillBlanks: [
+      {
+        num: 7,
+        prompt: "The players of the other team are called ____________________.",
+        accepted: ["opponents"],
+        displayAnswer: "opponents",
+        explanation: "Opponents are the players on the opposing team."
+      },
+      {
+        num: 8,
+        prompt: "Moving the ball with small kicks is called ____________________.",
+        accepted: ["dribbling"],
+        displayAnswer: "dribbling",
+        explanation: "Dribbling means moving the ball forward with small taps/kicks."
+      },
+      {
+        num: 9,
+        prompt: "Coach gave the team a ____________________ before the match.",
+        accepted: ["pep talk", "peptalk"],
+        displayAnswer: "pep talk",
+        explanation: "A pep talk is a short encouraging speech before a game."
+      },
+      {
+        num: 10,
+        prompt: "Lindo ____________________ happily when his team won.",
+        accepted: ["beamed"],
+        displayAnswer: "beamed",
+        explanation: "To beam means to smile very brightly and happily."
+      }
+    ],
+    shortAnswers: [
+      {
+        num: 11,
+        prompt: "What game does Yapo like to play?",
+        marks: 2,
+        keywords: ["football", "soccer", "play"],
+        modelAnswer: "Yapo likes to play football."
+      },
+      {
+        num: 12,
+        prompt: "What sound does a frog make?",
+        marks: 2,
+        keywords: ["croak", "ribbit"],
+        modelAnswer: "A frog makes a 'croak, croak' sound."
+      },
+      {
+        num: 13,
+        prompt: "Name two things you can do with a football.",
+        marks: 2,
+        keywords: ["kick", "pass", "dribble", "bounce", "roll", "throw"],
+        modelAnswer: "We can kick, dribble, pass, or bounce a football. (Any two)"
+      }
+    ],
+    scene: {
+      cssClass: "",
+      sky: "☁️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☁️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☀️",
+      ground: "👦 &nbsp; 👧 &nbsp; ⚽ &nbsp; 👦 &nbsp; 👧",
+      caption: "Children playing on a sunny green field"
+    },
+    sceneMcq: [
+      {
+        num: 14,
+        prompt: "What are the children playing?",
+        options: ["a. Cricket", "b. Football", "c. Tennis", "d. Hockey"],
+        answer: "b. Football",
+        explanation: "They are playing with footballs on the green grass."
+      },
+      {
+        num: 15,
+        prompt: "How many children can you see in the picture?",
+        options: ["a. Two", "b. Three", "c. Four", "d. Five"],
+        answer: "c. Four",
+        explanation: "There are four children (two boys and two girls)."
+      },
+      {
+        num: 16,
+        prompt: "What is the weather like in the picture?",
+        options: ["a. Rainy", "b. Snowy", "c. Sunny", "d. Windy"],
+        answer: "c. Sunny",
+        explanation: "The bright yellow sun shows it is a sunny day!"
+      }
+    ],
+    sceneOpen: {
+      num: 17,
+      prompt: "Do you like playing football? Give one reason for your answer.",
+      marks: 1,
+      keywords: ["yes", "no", "fun", "exercise", "friends", "like", "healthy", "run"],
+      modelAnswer: "Yes, I like playing football because it is fun and keeps me healthy and active. (Any clear personal reason)"
+    }
   },
   {
     id: 2,
-    title: "Computer Science Worksheet – 2",
-    subtitle: "Lesson 5: MS Word 2021 and Lesson 6: Draw with Paint",
-    subject: "Computer Science",
-    maxMarks: 20,
-    sections: [
+    title: "Practice Worksheet – 2",
+    subtitle: "Periodic Assessment-3 Practice • Class II English • Max Marks: 20",
+    picQuestions: [
       {
-        code: "Section A",
-        title: "Write the Meaning",
-        marks: 4,
-        instruction: "Write the meaning of each word in one clear line.",
-        type: "open",
-        items: [
-          {
-            id: "w2_a1",
-            num: 1,
-            prompt: "Cursor",
-            marks: 1,
-            keywords: ["blinking", "line", "type", "text", "position"],
-            modelAnswer: "The blinking vertical line in the document area that shows where typed text will appear."
-          },
-          {
-            id: "w2_a2",
-            num: 2,
-            prompt: "Launch",
-            marks: 1,
-            keywords: ["open", "start", "run", "program"],
-            modelAnswer: "To start or open a computer program or application."
-          },
-          {
-            id: "w2_a3",
-            num: 3,
-            prompt: "Length",
-            marks: 1,
-            keywords: ["long", "size", "measure", "end"],
-            modelAnswer: "How long an object or line is from one end to the other."
-          },
-          {
-            id: "w2_a4",
-            num: 4,
-            prompt: "Width",
-            marks: 1,
-            keywords: ["wide", "broad", "side", "thickness"],
-            modelAnswer: "How wide or broad an object or shape is from side to side."
-          }
-        ]
+        num: 1,
+        visual: "🐸",
+        options: ["frog", "frogs"],
+        answer: "frog",
+        explanation: "There is only one frog, so we pick the singular word 'frog'!"
       },
       {
-        code: "Section B",
-        title: "True or False",
-        marks: 5,
-        instruction: "Tap T for True or F for False.",
-        type: "tf",
-        items: [
-          {
-            id: "w2_b1",
-            num: 1,
-            prompt: "The Quick Access Toolbar has commands like Save, Undo and Redo.",
-            answer: "T (True)",
-            explanation: "True! Save, Undo, and Redo sit on the Quick Access Toolbar at the top-left."
-          },
-          {
-            id: "w2_b2",
-            num: 2,
-            prompt: "The title bar shows the name of the currently open document.",
-            answer: "T (True)",
-            explanation: "True! The Title bar at the top displays the document's file name."
-          },
-          {
-            id: "w2_b3",
-            num: 3,
-            prompt: "Hold the Alt key with the oval tool to draw a perfect circle.",
-            answer: "F (False)",
-            explanation: "False — you hold the Shift key (not Alt) with the Oval tool to draw a perfect circle."
-          },
-          {
-            id: "w2_b4",
-            num: 4,
-            prompt: "The curve tool is used to draw curved lines like a leaf.",
-            answer: "T (True)",
-            explanation: "True! The Curve tool lets you bend lines smoothly to draw shapes like leaves or waves."
-          },
-          {
-            id: "w2_b5",
-            num: 5,
-            prompt: "The status bar shows the name of the program at the top.",
-            answer: "F (False)",
-            explanation: "False — the Title bar is at the top; the Status bar is at the bottom."
-          }
-        ]
+        num: 2,
+        visual: "🐛 🐛 🐛",
+        options: ["bug", "bugs"],
+        answer: "bugs",
+        explanation: "There are three bugs, so the plural word 'bugs' is correct!"
       },
       {
-        code: "Section C",
-        title: "Multiple Choice Questions",
-        marks: 4,
-        instruction: "Click the correct answer.",
-        type: "mcq",
-        items: [
-          {
-            id: "w2_c1",
-            num: 1,
-            prompt: "What is the default name of a Word document before saving?",
-            options: ["a) Word1", "b) File1", "c) Document1"],
-            answer: "c) Document1",
-            explanation: "MS Word names a new unsaved file 'Document1' by default."
-          },
-          {
-            id: "w2_c2",
-            num: 2,
-            prompt: "Which option is used to zoom in or zoom out of the document?",
-            options: ["a) Zoom Slider", "b) Title Bar", "c) Scroll Bar"],
-            answer: "a) Zoom Slider",
-            explanation: "The Zoom Slider on the bottom-right zooms in (+) or zooms out (-)."
-          },
-          {
-            id: "w2_c3",
-            num: 3,
-            prompt: "Where do we draw in the Paint window?",
-            options: ["a) Drawing area", "b) Title Bar"],
-            answer: "a) Drawing area",
-            explanation: "The large white canvas in the middle of Paint is the Drawing area."
-          },
-          {
-            id: "w2_c4",
-            num: 4,
-            prompt: "Which tool fills colours inside a shape?",
-            options: ["a) Eraser", "b) Fill with colour"],
-            answer: "b) Fill with colour",
-            explanation: "The Fill with colour (paint bucket) tool fills a closed shape with colour."
-          }
-        ]
-      },
-      {
-        code: "Section D",
-        title: "Question and Answer",
-        marks: 7,
-        instruction: "Answer the following questions neatly.",
-        type: "open",
-        items: [
-          {
-            id: "w2_d1",
-            num: 1,
-            prompt: "What can you do using MS Word?",
-            marks: 2,
-            keywords: ["type", "letter", "poem", "story", "edit", "save", "print"],
-            modelAnswer: "Using MS Word, we can type letters, poems, and stories, edit and format text, add pictures, and save or print our work. (2M)"
-          },
-          {
-            id: "w2_d2",
-            num: 2,
-            prompt: "Name any four parts of a Word window.",
-            marks: 2,
-            keywords: ["title", "ribbon", "cursor", "status", "scroll", "quick", "document"],
-            modelAnswer: "Title bar, Ribbon, Quick Access Toolbar, Document area, Cursor, Scroll bars, and Status bar (any four = 2M)."
-          },
-          {
-            id: "w2_d3",
-            num: 3,
-            prompt: "Name any three tools in Paint.",
-            marks: 1,
-            keywords: ["pencil", "eraser", "brush", "fill", "text", "picker", "magnifier", "oval"],
-            modelAnswer: "Pencil tool, Eraser tool, Fill with colour tool, Brushes, Text tool, and Colour picker (any three = 1M)."
-          },
-          {
-            id: "w2_d4",
-            num: 4,
-            prompt: "What is the use of the Eraser tool?",
-            marks: 1,
-            keywords: ["erase", "rub", "remove", "mistake", "part", "drawing"],
-            modelAnswer: "The Eraser tool is used to rub out or remove mistakes and unwanted parts of a drawing. (1M)"
-          },
-          {
-            id: "w2_d5",
-            num: 5,
-            prompt: "Which key do you hold with the oval tool, and what does it draw?",
-            marks: 1,
-            keywords: ["shift", "circle"],
-            modelAnswer: "We hold the Shift key with the Oval tool, and it draws a perfect circle. (1M)"
-          }
-        ]
+        num: 3,
+        visual: "🏅 🏅",
+        options: ["medal", "medals"],
+        answer: "medals",
+        explanation: "There are two medals, so we pick 'medals'!"
       }
-    ]
+    ],
+    story: {
+      title: "Fifi the Frog",
+      text: "Fifi the frog lives in a bog near a big pond. It is a wet place with floating weeds. Every evening, Fifi sits on a weed and goes "croak, croak". Many bugs come to the weeds. Fifi catches the bugs and sups on them. Her friend Toto says, "You have a charming voice!" Fifi smiles happily."
+    },
+    storyQuestions: [
+      {
+        num: 4,
+        prompt: "Where does Fifi live?",
+        options: ["a. In a house", "b. In a bog near a pond", "c. In a tree", "d. In a school"],
+        answer: "b. In a bog near a pond",
+        explanation: "Fifi the frog lives in a bog near a big pond."
+      },
+      {
+        num: 5,
+        prompt: "What does Fifi sit on every evening?",
+        options: ["a. A rock", "b. A boat", "c. A weed", "d. A bench"],
+        answer: "c. A weed",
+        explanation: "Every evening, Fifi sits on a floating weed and croaks."
+      },
+      {
+        num: 6,
+        prompt: "Toto says Fifi's voice is odd. True or False?",
+        options: ["a. True", "b. False"],
+        answer: "b. False",
+        explanation: "False! Toto says, 'You have a charming voice!'"
+      }
+    ],
+    wordBank: ["bog", "weed", "sup", "odd"],
+    fillBlanks: [
+      {
+        num: 7,
+        prompt: "A ____________________ is a wild plant.",
+        accepted: ["weed"],
+        displayAnswer: "weed",
+        explanation: "A weed is a wild plant that grows on its own."
+      },
+      {
+        num: 8,
+        prompt: "A frog lives in a ____________________, an area of soft, wet ground.",
+        accepted: ["bog"],
+        displayAnswer: "bog",
+        explanation: "A bog is a muddy, wet ground where frogs like to live."
+      },
+      {
+        num: 9,
+        prompt: "To ____________________ means to eat dinner.",
+        accepted: ["sup"],
+        displayAnswer: "sup",
+        explanation: "'Sup' means to have supper or dinner."
+      },
+      {
+        num: 10,
+        prompt: "Something strange is ____________________.",
+        accepted: ["odd"],
+        displayAnswer: "odd",
+        explanation: "'Odd' means unusual or strange."
+      }
+    ],
+    shortAnswers: [
+      {
+        num: 11,
+        prompt: "Why was Yapo sad after winning?",
+        marks: 2,
+        keywords: ["team", "alone", "friends", "pass", "together", "sad"],
+        modelAnswer: "Yapo was sad because he did not play as a team / pass the ball to his friends."
+      },
+      {
+        num: 12,
+        prompt: "Where do frogs live?",
+        marks: 2,
+        keywords: ["water", "land", "pond", "bog", "wet"],
+        modelAnswer: "Frogs live in wet places like bogs and ponds, both on land and in water."
+      },
+      {
+        num: 13,
+        prompt: "Who is Neeraj Chopra?",
+        marks: 2,
+        keywords: ["javelin", "athlete", "gold", "olympic", "india", "throw"],
+        modelAnswer: "Neeraj Chopra is a famous Indian javelin thrower and Olympic gold medalist."
+      }
+    ],
+    scene: {
+      cssClass: "pond-scene",
+      sky: "☁️ &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; 🦋 &nbsp; ☀️",
+      ground: "🐛 &nbsp; 🐸 &nbsp; 🌿 &nbsp; 🐸 &nbsp; 🌿 &nbsp; 🐸",
+      caption: "Three happy frogs in a sunny pond"
+    },
+    sceneMcq: [
+      {
+        num: 14,
+        prompt: "Which animal can you see in the picture?",
+        options: ["a. Fish", "b. Frog", "c. Duck", "d. Rabbit"],
+        answer: "b. Frog",
+        explanation: "There are green frogs sitting in the pond!"
+      },
+      {
+        num: 15,
+        prompt: "How many frogs can you see in the picture?",
+        options: ["a. One", "b. Two", "c. Three", "d. Four"],
+        answer: "c. Three",
+        explanation: "Count them: one, two, three frogs!"
+      },
+      {
+        num: 16,
+        prompt: "What is the weather like in the picture?",
+        options: ["a. Rainy", "b. Snowy", "c. Sunny", "d. Windy"],
+        answer: "c. Sunny",
+        explanation: "The bright sun is shining in the blue sky."
+      }
+    ],
+    sceneOpen: {
+      num: 17,
+      prompt: "Do you like frogs? Give one reason for your answer.",
+      marks: 1,
+      keywords: ["yes", "no", "cute", "jump", "green", "bugs", "croak"],
+      modelAnswer: "Yes, I like frogs because they are cute, can jump high, and eat harmful bugs. (Any clear reason)"
+    }
+  },
+  {
+    id: 3,
+    title: "Practice Worksheet – 3",
+    subtitle: "Periodic Assessment-3 Practice • Class II English • Max Marks: 20",
+    picQuestions: [
+      {
+        num: 1,
+        visual: "🏅 🏅 🏅",
+        options: ["medal", "medals"],
+        answer: "medals",
+        explanation: "There are three medals, so the plural word 'medals' is right!"
+      },
+      {
+        num: 2,
+        visual: "🏆",
+        options: ["trophy", "trophies"],
+        answer: "trophy",
+        explanation: "There is just one trophy, so we choose 'trophy'!"
+      },
+      {
+        num: 3,
+        visual: "⚽",
+        options: ["ball", "balls"],
+        answer: "ball",
+        explanation: "There is one football, so 'ball' is correct!"
+      }
+    ],
+    story: {
+      title: "Asha, the Young Athlete",
+      text: "Asha is a young athlete. She is the captain of her school team. On Sports Day, she wears her green jersey with the school logo. Before the race, her coach pats her on the back. Asha runs very fast and wins the race. She grabs the gold medal and smiles. Her team claps for her."
+    },
+    storyQuestions: [
+      {
+        num: 4,
+        prompt: "What does Asha wear on Sports Day?",
+        options: ["a. A blue cap", "b. A green jersey", "c. A red scarf", "d. A white coat"],
+        answer: "b. A green jersey",
+        explanation: "Asha wears her green jersey with the school logo."
+      },
+      {
+        num: 5,
+        prompt: "Who pats Asha on the back?",
+        options: ["a. Her coach", "b. Her mother", "c. Her friend", "d. Her teacher"],
+        answer: "a. Her coach",
+        explanation: "Before the race, her coach pats her on the back."
+      },
+      {
+        num: 6,
+        prompt: "Asha loses the race. True or False?",
+        options: ["a. True", "b. False"],
+        answer: "b. False",
+        explanation: "False! Asha runs very fast and wins the race."
+      }
+    ],
+    wordBank: ["logo", "grab", "pat", "spin"],
+    fillBlanks: [
+      {
+        num: 7,
+        prompt: "A ____________________ is a small picture.",
+        accepted: ["logo"],
+        displayAnswer: "logo",
+        explanation: "A logo is a small symbol or picture for a school or team."
+      },
+      {
+        num: 8,
+        prompt: "To ____________________ is to turn around quickly.",
+        accepted: ["spin"],
+        displayAnswer: "spin",
+        explanation: "Spin means to turn around and around fast."
+      },
+      {
+        num: 9,
+        prompt: "To ____________________ means to tap gently with an open hand.",
+        accepted: ["pat"],
+        displayAnswer: "pat",
+        explanation: "A gentle tap on the back or head is called a pat."
+      },
+      {
+        num: 10,
+        prompt: "To ____________________ means to take or hold something quickly.",
+        accepted: ["grab"],
+        displayAnswer: "grab",
+        explanation: "To grab means to snatch or hold something quickly."
+      }
+    ],
+    shortAnswers: [
+      {
+        num: 11,
+        prompt: "What advice did Coach Tazi give?",
+        marks: 2,
+        keywords: ["team", "pass", "together", "calm", "share", "play"],
+        modelAnswer: "Coach Tazi advised the players to stay calm, pass the ball, and play together as a team."
+      },
+      {
+        num: 12,
+        prompt: "What do frogs eat?",
+        marks: 2,
+        keywords: ["bug", "insect", "flies", "mosquito"],
+        modelAnswer: "Frogs eat bugs, flies, and other small insects."
+      },
+      {
+        num: 13,
+        prompt: "What is the lesson of the story "The Team Player"?",
+        marks: 2,
+        keywords: ["team", "together", "share", "win", "help", "friends"],
+        modelAnswer: "Working and playing together as a team brings true happiness and success."
+      }
+    ],
+    scene: {
+      cssClass: "track-scene",
+      sky: "🚩 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; ☀️",
+      ground: "🏃 &nbsp; 🏃 &nbsp; 🏃 &nbsp;&nbsp; 🏆",
+      caption: "Three children running a race towards a golden trophy"
+    },
+    sceneMcq: [
+      {
+        num: 14,
+        prompt: "What are the children doing?",
+        options: ["a. Swimming", "b. Dancing", "c. Running a race", "d. Sleeping"],
+        answer: "c. Running a race",
+        explanation: "They are running on a race track towards the trophy!"
+      },
+      {
+        num: 15,
+        prompt: "How many children are running?",
+        options: ["a. One", "b. Two", "c. Three", "d. Four"],
+        answer: "c. Three",
+        explanation: "There are three runners on the track."
+      },
+      {
+        num: 16,
+        prompt: "What prize can you see in the picture?",
+        options: ["a. A book", "b. A trophy", "c. A bag", "d. A kite"],
+        answer: "b. A trophy",
+        explanation: "A shining golden trophy is waiting at the finish line!"
+      }
+    ],
+    sceneOpen: {
+      num: 17,
+      prompt: "Which sport do you like the most? Give one reason for your answer.",
+      marks: 1,
+      keywords: ["like", "because", "fun", "play", "friends", "healthy", "run", "sport"],
+      modelAnswer: "I like badminton / football / swimming because it is fun and keeps me fit and happy. (Any clear personal answer)"
+    }
   }
 ];
 
-// State
 let activeWs = 0;
 let parentKeyOn = false;
 let isChecked = false;
-const answers = [{}, {}];
-const manualMarks = [{}, {}];
+const responses = [{}, {}, {}];
+const selfMarks = [{}, {}, {}];
 
-// DOM Elements
 const worksheetSheet = document.getElementById("worksheetSheet");
 const totalStarsEl = document.getElementById("totalStars");
 const parentKeyBtn = document.getElementById("parentKeyBtn");
@@ -393,10 +464,10 @@ if (dateInput) {
   dateInput.value = new Date().toISOString().split("T")[0];
 }
 
-function playDing(success = true) {
+function playDing(good = true) {
   try {
     const ctx = new (window.AudioContext || window.webkitAudioContext)();
-    const notes = success ? [523.25, 659.25, 783.99] : [440, 523.25];
+    const notes = good ? [523.25, 659.25, 783.99] : [440, 523.25];
     notes.forEach((freq, i) => {
       const osc = ctx.createOscillator();
       const gain = ctx.createGain();
@@ -415,7 +486,7 @@ function playDing(success = true) {
 function cleanStr(s) {
   return String(s || "")
     .toLowerCase()
-    .replace(/[^a-z0-9+\s]/g, "")
+    .replace(/[^a-z0-9\s]/g, "")
     .replace(/\s+/g, " ")
     .trim();
 }
@@ -430,159 +501,181 @@ function escapeHtml(str) {
 
 function renderSheet() {
   const ws = WORKSHEETS[activeWs];
-  const resp = answers[activeWs];
-  const marks = manualMarks[activeWs];
+  const resp = responses[activeWs];
+  const marks = selfMarks[activeWs];
 
-  let html = `
+  const html = `
     <div class="paper-header">
       <div class="paper-badges">
         <span class="paper-badge">Class II</span>
-        <span class="paper-badge">${ws.subject}</span>
-        <span class="paper-badge">Max Marks: ${ws.maxMarks}</span>
+        <span class="paper-badge">Subject: English</span>
+        <span class="paper-badge">Max Marks: 20M</span>
       </div>
       <h2>${ws.title}</h2>
       <p class="paper-sub">${ws.subtitle}</p>
     </div>
-  `;
 
-  ws.sections.forEach(sec => {
-    html += `
-      <div class="sec-group">
-        <div class="sec-banner">
-          <span>${sec.code}: ${sec.title}</span>
-          <span>${sec.marks} Marks</span>
-        </div>
-        <p class="sec-note">${sec.instruction}</p>
-        ${
-          sec.wordBank
-            ? `<div class="word-bank-hint">💡 Helpful Word Bank: ${sec.wordBank
-                .map(w => `<strong>${w}</strong>`)
-                .join(" &bull; ")}</div>`
-            : ""
-        }
-        ${sec.items.map(item => renderQuestion(sec, item, resp, marks)).join("")}
+    <!-- SECTION A -->
+    <div class="sec-group">
+      <div class="sec-banner">
+        <span>SECTION – A (Objective Type)</span>
+        <span>10 Marks</span>
       </div>
-    `;
-  });
+
+      <div class="sub-title">
+        <span>I. Look at the picture. Tap the correct word.</span>
+        <span class="marks-pill">3 × 1M = 3M</span>
+      </div>
+      ${ws.picQuestions.map(q => renderChoiceCard(q, resp, q.visual)).join("")}
+
+      <div class="sub-title">
+        <span>II. Read the story and tick the correct answer.</span>
+        <span class="marks-pill">3 × 1M = 3M</span>
+      </div>
+      <div class="story-card">
+        <h4>📖 ${ws.story.title}</h4>
+        <p>${ws.story.text}</p>
+      </div>
+      ${ws.storyQuestions.map(q => renderChoiceCard(q, resp, null)).join("")}
+
+      <div class="sub-title">
+        <span>III. Fill in the blanks with the correct word from the box.</span>
+        <span class="marks-pill">4 × 1M = 4M</span>
+      </div>
+      <div class="word-bank">
+        <span class="wb-label">Word Box:</span>
+        ${ws.wordBank.map(w => `<span class="wb-chip">${w}</span>`).join("")}
+      </div>
+      ${ws.fillBlanks.map(q => renderFillCard(q, resp)).join("")}
+    </div>
+
+    <!-- SECTION B -->
+    <div class="sec-group">
+      <div class="sec-banner">
+        <span>SECTION – B (Short Answers)</span>
+        <span>6 Marks</span>
+      </div>
+      <div class="sub-title">
+        <span>IV. Answer the following questions.</span>
+        <span class="marks-pill">3 × 2M = 6M</span>
+      </div>
+      ${ws.shortAnswers.map(q => renderOpenCard(q, resp, marks)).join("")}
+    </div>
+
+    <!-- SECTION C -->
+    <div class="sec-group">
+      <div class="sec-banner">
+        <span>SECTION – C (Picture Based)</span>
+        <span>4 Marks</span>
+      </div>
+      <div class="sub-title">
+        <span>V. Look at the picture and answer the questions.</span>
+        <span class="marks-pill">4 × 1M = 4M</span>
+      </div>
+      <div class="scene-box ${ws.scene.cssClass}">
+        <div class="scene-sky">${ws.scene.sky}</div>
+        <div class="scene-ground">${ws.scene.ground}</div>
+        <span class="scene-caption">${ws.scene.caption}</span>
+      </div>
+      ${ws.sceneMcq.map(q => renderChoiceCard(q, resp, null)).join("")}
+      ${renderOpenCard(ws.sceneOpen, resp, marks)}
+    </div>
+  `;
 
   worksheetSheet.innerHTML = html;
   bindInputs();
   refreshTotalStars();
 }
 
-function renderQuestion(sec, item, resp, marks) {
-  if (sec.type === "mcq" || sec.type === "tf") {
-    const options = sec.type === "tf" ? ["T (True)", "F (False)"] : item.options;
-    const chosen = resp[item.id];
-    let stateClass = "";
-    let fbHtml = "";
+function renderChoiceCard(q, resp, visualHtml) {
+  const chosen = resp[q.num];
+  let cls = "";
+  let fb = "";
 
-    if (isChecked) {
-      if (chosen === item.answer) {
-        stateClass = "correct";
-        fbHtml = `<div class="fb-line ok">✅ Great job! ${item.explanation}</div>`;
-      } else {
-        stateClass = "incorrect";
-        fbHtml = `<div class="fb-line err">💡 Correct answer: <strong>${item.answer}</strong>. ${item.explanation}</div>`;
-      }
-    } else if (parentKeyOn) {
-      fbHtml = `<div class="model-box">🔑 <strong>Answer Key:</strong> ${item.answer}</div>`;
+  if (isChecked) {
+    if (chosen === q.answer) {
+      cls = "correct";
+      fb = `<div class="fb-line ok">✅ Awesome! ${q.explanation}</div>`;
+    } else {
+      cls = "incorrect";
+      fb = `<div class="fb-line err">💡 Correct answer: <strong>${q.answer}</strong>. ${q.explanation}</div>`;
     }
-
-    return `
-      <div class="q-box ${stateClass}">
-        <div class="q-prompt"><span class="q-badge">${item.num}</span> ${item.prompt}</div>
-        <div class="choices-row">
-          ${options
-            .map(
-              opt =>
-                `<button type="button" class="opt-btn ${chosen === opt ? "selected" : ""}" data-choice-id="${item.id}" data-val="${escapeHtml(opt)}">${opt}</button>`
-            )
-            .join("")}
-        </div>
-        ${fbHtml}
-      </div>
-    `;
-  }
-
-  if (sec.type === "fill") {
-    const val = resp[item.id] || "";
-    const norm = cleanStr(val);
-    const matched = item.accepted.some(acc => norm === cleanStr(acc));
-    let stateClass = "";
-    let fbHtml = "";
-
-    if (isChecked) {
-      if (matched) {
-        stateClass = "correct";
-        fbHtml = `<div class="fb-line ok">✅ Spot on! ${item.explanation}</div>`;
-      } else {
-        stateClass = "incorrect";
-        fbHtml = `<div class="fb-line err">💡 Expected answer: <strong>${item.displayAnswer}</strong>. ${item.explanation}</div>`;
-      }
-    } else if (parentKeyOn) {
-      fbHtml = `<div class="model-box">🔑 <strong>Answer Key:</strong> ${item.displayAnswer}</div>`;
-    }
-
-    return `
-      <div class="q-box ${stateClass}">
-        <div class="q-prompt"><span class="q-badge">${item.num}</span> ${item.prompt}</div>
-        <input type="text" class="blank-input" data-fill-id="${item.id}" value="${escapeHtml(val)}" placeholder="Type missing word..." />
-        ${fbHtml}
-      </div>
-    `;
-  }
-
-  // Open-ended questions (Hard Words, Write the Meaning, Question & Answer)
-  const showModel = isChecked || parentKeyOn;
-  const boxClass = isChecked ? "review-mode" : "";
-  const curMark = marks[item.id];
-  const maxM = item.marks || 1;
-  const markOptions = [];
-  for (let m = maxM; m >= 0; m--) markOptions.push(m);
-
-  let inputHtml = "";
-  if (item.steps) {
-    const stepVals = Array.isArray(resp[item.id]) ? resp[item.id] : ["", "", ""];
-    const romans = ["i)", "ii)", "iii)"];
-    inputHtml = `
-      <div class="steps-stack">
-        ${romans
-          .map(
-            (r, idx) => `
-          <div class="step-row">
-            <span class="step-roman">${r}</span>
-            <input type="text" class="step-input" data-step-id="${item.id}" data-step-idx="${idx}" value="${escapeHtml(stepVals[idx] || "")}" placeholder="Write step ${idx + 1}..." />
-          </div>
-        `
-          )
-          .join("")}
-      </div>
-    `;
-  } else {
-    const val = resp[item.id] || "";
-    inputHtml = `<textarea class="answer-textarea" rows="2" data-open-id="${item.id}" placeholder="Write your answer neatly here...">${escapeHtml(val)}</textarea>`;
+  } else if (parentKeyOn) {
+    fb = `<div class="model-box">🔑 <strong>Answer Key:</strong> ${q.answer}</div>`;
   }
 
   return `
-    <div class="q-box ${boxClass}">
+    <div class="q-box ${cls}">
+      ${visualHtml ? `<div class="pic-display">${visualHtml}</div>` : ""}
+      <div class="q-prompt"><span class="q-badge">${q.num}</span> ${q.prompt || "Choose the correct word for the picture:"}</div>
+      <div class="choices-row">
+        ${q.options
+          .map(
+            opt =>
+              `<button type="button" class="opt-btn ${chosen === opt ? "selected" : ""}" data-choice-q="${q.num}" data-val="${escapeHtml(opt)}">${opt}</button>`
+          )
+          .join("")}
+      </div>
+      ${fb}
+    </div>
+  `;
+}
+
+function renderFillCard(q, resp) {
+  const val = resp[q.num] || "";
+  const norm = cleanStr(val);
+  const ok = q.accepted.some(acc => norm === cleanStr(acc));
+  let cls = "";
+  let fb = "";
+
+  if (isChecked) {
+    if (ok) {
+      cls = "correct";
+      fb = `<div class="fb-line ok">✅ Great spelling! ${q.explanation}</div>`;
+    } else {
+      cls = "incorrect";
+      fb = `<div class="fb-line err">💡 Correct word: <strong>${q.displayAnswer}</strong>. ${q.explanation}</div>`;
+    }
+  } else if (parentKeyOn) {
+    fb = `<div class="model-box">🔑 <strong>Answer Key:</strong> ${q.displayAnswer}</div>`;
+  }
+
+  return `
+    <div class="q-box ${cls}">
+      <div class="q-prompt"><span class="q-badge">${q.num}</span> ${q.prompt}</div>
+      <input type="text" class="blank-input" data-fill-q="${q.num}" value="${escapeHtml(val)}" placeholder="Type word from the box..." />
+      ${fb}
+    </div>
+  `;
+}
+
+function renderOpenCard(q, resp, marks) {
+  const val = resp[q.num] || "";
+  const curMark = marks[q.num];
+  const maxM = q.marks;
+  const showModel = isChecked || parentKeyOn;
+  const markBtns = [];
+  for (let m = maxM; m >= 0; m--) markBtns.push(m);
+
+  return `
+    <div class="q-box ${isChecked ? "review-mode" : ""}">
       <div class="q-prompt">
-        <span class="q-badge">${item.num}</span> ${item.prompt}
+        <span class="q-badge">${q.num}</span> ${q.prompt}
         <span class="marks-pill">${maxM} ${maxM === 1 ? "Mark" : "Marks"}</span>
       </div>
-      ${inputHtml}
+      <textarea class="answer-textarea" rows="2" data-open-q="${q.num}" placeholder="Write your answer neatly here...">${escapeHtml(val)}</textarea>
       ${
         showModel
           ? `<div class="model-box">
-              <strong>📘 Model Answer:</strong> ${item.modelAnswer}
+              <strong>📘 Model Answer:</strong> ${q.modelAnswer}
               ${
                 isChecked
                   ? `<div class="grade-bar">
                       <span><strong>Self / Parent Score:</strong></span>
-                      ${markOptions
+                      ${markBtns
                         .map(
                           m =>
-                            `<button type="button" class="grade-chip ${curMark === m ? "active" : ""}" data-mark-id="${item.id}" data-mark-val="${m}">${m} / ${maxM}</button>`
+                            `<button type="button" class="grade-chip ${curMark === m ? "active" : ""}" data-mark-q="${q.num}" data-mark-val="${m}">${m} / ${maxM}</button>`
                         )
                         .join("")}
                     </div>`
@@ -596,39 +689,28 @@ function renderQuestion(sec, item, resp, marks) {
 }
 
 function bindInputs() {
-  document.querySelectorAll("[data-choice-id]").forEach(btn => {
+  document.querySelectorAll("[data-choice-q]").forEach(btn => {
     btn.addEventListener("click", () => {
-      answers[activeWs][btn.dataset.choiceId] = btn.dataset.val;
+      responses[activeWs][Number(btn.dataset.choiceQ)] = btn.dataset.val;
       renderSheet();
     });
   });
 
-  document.querySelectorAll("[data-fill-id]").forEach(inp => {
+  document.querySelectorAll("[data-fill-q]").forEach(inp => {
     inp.addEventListener("input", () => {
-      answers[activeWs][inp.dataset.fillId] = inp.value;
+      responses[activeWs][Number(inp.dataset.fillQ)] = inp.value;
     });
   });
 
-  document.querySelectorAll("[data-open-id]").forEach(area => {
+  document.querySelectorAll("[data-open-q]").forEach(area => {
     area.addEventListener("input", () => {
-      answers[activeWs][area.dataset.openId] = area.value;
+      responses[activeWs][Number(area.dataset.openQ)] = area.value;
     });
   });
 
-  document.querySelectorAll("[data-step-id]").forEach(inp => {
-    inp.addEventListener("input", () => {
-      const id = inp.dataset.stepId;
-      const idx = Number(inp.dataset.stepIdx);
-      if (!Array.isArray(answers[activeWs][id])) {
-        answers[activeWs][id] = ["", "", ""];
-      }
-      answers[activeWs][id][idx] = inp.value;
-    });
-  });
-
-  document.querySelectorAll("[data-mark-id]").forEach(btn => {
+  document.querySelectorAll("[data-mark-q]").forEach(btn => {
     btn.addEventListener("click", () => {
-      manualMarks[activeWs][btn.dataset.markId] = Number(btn.dataset.markVal);
+      selfMarks[activeWs][Number(btn.dataset.markQ)] = Number(btn.dataset.markVal);
       renderSheet();
       showScoreBanner();
     });
@@ -637,30 +719,28 @@ function bindInputs() {
 
 function computeScore(wsIdx) {
   const ws = WORKSHEETS[wsIdx];
-  const resp = answers[wsIdx];
-  const marks = manualMarks[wsIdx];
+  const resp = responses[wsIdx];
+  const marks = selfMarks[wsIdx];
   let total = 0;
 
-  ws.sections.forEach(sec => {
-    sec.items.forEach(item => {
-      if (sec.type === "mcq" || sec.type === "tf") {
-        if (resp[item.id] === item.answer) total += 1;
-      } else if (sec.type === "fill") {
-        const norm = cleanStr(resp[item.id] || "");
-        if (item.accepted.some(acc => norm === cleanStr(acc))) total += 1;
-      } else if (sec.type === "open") {
-        if (typeof marks[item.id] === "number") {
-          total += marks[item.id];
-        } else if (isChecked) {
-          const rawText = Array.isArray(resp[item.id]) ? resp[item.id].join(" ") : (resp[item.id] || "");
-          const norm = cleanStr(rawText);
-          const hits = item.keywords.filter(kw => norm.includes(kw)).length;
-          const est = hits >= 2 ? item.marks : hits === 1 ? Math.max(1, Math.floor(item.marks / 2)) : 0;
-          marks[item.id] = est;
-          total += est;
-        }
-      }
-    });
+  ws.picQuestions.forEach(q => { if (resp[q.num] === q.answer) total += 1; });
+  ws.storyQuestions.forEach(q => { if (resp[q.num] === q.answer) total += 1; });
+  ws.fillBlanks.forEach(q => {
+    const norm = cleanStr(resp[q.num] || "");
+    if (q.accepted.some(acc => norm === cleanStr(acc))) total += 1;
+  });
+  ws.sceneMcq.forEach(q => { if (resp[q.num] === q.answer) total += 1; });
+
+  [...ws.shortAnswers, ws.sceneOpen].forEach(q => {
+    if (typeof marks[q.num] === "number") {
+      total += marks[q.num];
+    } else if (isChecked && wsIdx === activeWs) {
+      const norm = cleanStr(resp[q.num] || "");
+      const hits = q.keywords.filter(kw => norm.includes(kw)).length;
+      const est = hits >= 2 ? q.marks : hits === 1 ? Math.max(1, Math.floor(q.marks / 2)) : 0;
+      marks[q.num] = est;
+      total += est;
+    }
   });
 
   return total;
@@ -668,25 +748,23 @@ function computeScore(wsIdx) {
 
 function refreshTotalStars() {
   let sum = 0;
-  WORKSHEETS.forEach((_, idx) => {
-    sum += computeScore(idx);
-  });
+  WORKSHEETS.forEach((_, idx) => { sum += computeScore(idx); });
   totalStarsEl.textContent = sum;
 }
 
 function showScoreBanner() {
   const sc = computeScore(activeWs);
-  const student = (document.getElementById("studentName").value || "Champion").trim();
+  const name = (document.getElementById("studentName").value || "Superstar").trim();
   const icon = sc >= 17 ? "🏆" : sc >= 12 ? "🌟" : "💪";
   scoreBanner.classList.remove("hidden");
   scoreBanner.innerHTML = `
-    <h3>${icon} Well Done, ${escapeHtml(student)}! Score: ${sc} / 20 Marks</h3>
-    <p>You earned ${sc} Stars on ${WORKSHEETS[activeWs].title}! Review the green/red hints above or confirm written marks with a parent.</p>
+    <h3>${icon} Wonderful Job, ${escapeHtml(name)}! Score: ${sc} / 20 Marks</h3>
+    <p>You earned ${sc} Stars on ${WORKSHEETS[activeWs].title}! Review any highlighted hints above or confirm written marks with a parent.</p>
   `;
   refreshTotalStars();
 }
 
-// Tab switching
+// Switch worksheet tabs
 document.querySelectorAll(".ws-tab").forEach(tab => {
   tab.addEventListener("click", () => {
     document.querySelectorAll(".ws-tab").forEach(t => t.classList.remove("active"));
@@ -715,19 +793,17 @@ checkBtn.addEventListener("click", () => {
   scoreBanner.scrollIntoView({ behavior: "smooth", block: "nearest" });
 });
 
-// Reset worksheet
+// Reset active worksheet
 resetBtn.addEventListener("click", () => {
-  answers[activeWs] = {};
-  manualMarks[activeWs] = {};
+  responses[activeWs] = {};
+  selfMarks[activeWs] = {};
   isChecked = false;
   scoreBanner.classList.add("hidden");
   renderSheet();
 });
 
 // Print worksheet
-printBtn.addEventListener("click", () => {
-  window.print();
-});
+printBtn.addEventListener("click", () => window.print());
 
 // Initial render
 renderSheet();
